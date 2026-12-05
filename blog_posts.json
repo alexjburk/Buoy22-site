@@ -5,7 +5,7 @@
     "description": "CRM data drift is the gap between what your team is supposed to do and what your CRM actually shows. Here's what causes it, and why nobody notices until forecasting breaks.",
     "date": "2026-09-15",
     "date_display": "September 15, 2026",
-    "excerpt": "Nobody deletes their sales process on purpose. It erodes one skipped field at a time \u2014 and by the time it shows up in a missed forecast, it's already been happening for months.",
+    "excerpt": "Nobody deletes their sales process on purpose. It erodes one skipped field at a time — and by the time it shows up in a missed forecast, it's already been happening for months.",
     "source": "legacy"
   },
   {
@@ -14,7 +14,7 @@
     "description": "A RevOps playbook for HubSpot CRM data quality: required fields, property sprawl, stage integrity, freeform criteria, and when native tools stop.",
     "date": "2026-09-18",
     "date_display": "September 18, 2026",
-    "excerpt": "If the portal looks complete but forecasts still miss and next steps say \u201cwill follow up,\u201d you have a process problem dressed up as hygiene.",
+    "excerpt": "If the portal looks complete but forecasts still miss and next steps say “will follow up,” you have a process problem dressed up as hygiene.",
     "source": "legacy",
     "note": "Live since 2026-09-18 per buildwithbuoy.com (date/excerpt synced to live site 2026-09-29)."
   },
@@ -31,16 +31,16 @@
   {
     "slug": "signs-your-crm-data-has-drifted",
     "title": "10 Signs Your CRM Data Has Drifted (Before It Shows Up in Your Forecast)",
-    "description": "Blank fields are easy to spot. Drift isn't \u2014 it's a field that looks completely normal and just isn't telling the truth anymore. Here are 10 concrete signs to check for.",
+    "description": "Blank fields are easy to spot. Drift isn't — it's a field that looks completely normal and just isn't telling the truth anymore. Here are 10 concrete signs to check for.",
     "date": "2026-09-22",
     "date_display": "September 22, 2026",
-    "excerpt": "Blank fields are easy to catch. Drift is harder \u2014 it's a field that looks completely normal and just isn't telling the truth anymore. Here's what to actually look for.",
+    "excerpt": "Blank fields are easy to catch. Drift is harder — it's a field that looks completely normal and just isn't telling the truth anymore. Here's what to actually look for.",
     "source": "legacy"
   },
   {
     "slug": "why-forecasts-miss-when-crm-drift-becomes-a-board-problem",
     "title": "When CRM Drift Becomes a Board Problem (and Why Forecasts Miss)",
-    "description": "CRM drift is the gap between how GTM is supposed to run and what HubSpot records say. How CEOs, COOs, and CROs catch it today\u2014not in next quarter's forecast review.",
+    "description": "CRM drift is the gap between how GTM is supposed to run and what HubSpot records say. How CEOs, COOs, and CROs catch it today—not in next quarter's forecast review.",
     "date": "2026-10-01",
     "date_display": "October 1, 2026",
     "excerpt": "Forecast surprises rarely start in the meeting. They start when HubSpot records quietly drift from how your GTM process is supposed to work. Document the process, flag the drift in-record, and the miss stops being a surprise.",
@@ -52,7 +52,7 @@
     "description": "Process truth in HubSpot means deal records still match how your sales process is supposed to run. How CEOs, COOs, and CROs document it, flag drift, and only then trust the forecast.",
     "date": "2026-10-06",
     "date_display": "October 6, 2026",
-    "excerpt": "Write down how your sales process is supposed to run\u2014stage exit criteria, next steps, close dates, loss reasons\u2014then flag the moment HubSpot drifts from it. The forecast is only as honest as the record underneath it.",
+    "excerpt": "Write down how your sales process is supposed to run—stage exit criteria, next steps, close dates, loss reasons—then flag the moment HubSpot drifts from it. The forecast is only as honest as the record underneath it.",
     "source": "calendar"
   },
   {
@@ -106,7 +106,16 @@
     "description": "Pipeline and NRR often use different definitions of won, ARR, and timing on HubSpot. How CEOs, COOs, and CROs stop the customer journey from hiding two dialects until the leadership review.",
     "date": "2026-11-26",
     "date_display": "November 26, 2026",
-    "excerpt": "Pipeline speaks Sales. NRR speaks Finance. When \u2018won,\u2019 ARR, and timing mean different things, the customer journey is a slide\u2014not an operating system.",
+    "excerpt": "Pipeline speaks Sales. NRR speaks Finance. When ‘won,’ ARR, and timing mean different things, the customer journey is a slide—not an operating system.",
+    "source": "calendar"
+  },
+  {
+    "slug": "when-the-crm-and-the-contract-disagree",
+    "title": "When the CRM and the Contract Disagree, Which Number Do You Trust?",
+    "description": "When HubSpot and the contract disagree on amount, products, or dates, leadership's ARR and churn start to vary by team. How CEOs, COOs, and CROs write down how the record is supposed to look—and find the drift.",
+    "date": "2026-12-05",
+    "date_display": "December 5, 2026",
+    "excerpt": "Your team agreed what a closed deal, an amendment, and a renewal should look like in the CRM. Then the records drift from the contract—and ARR and churn start to depend on whom you ask.",
     "source": "calendar"
   }
 ]

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>When the CRM and the Contract Disagree, Which Number Do You Trust? | Buoy</title>
+<meta name="description" content="When HubSpot and the contract disagree on amount, products, or dates, leadership&#x27;s ARR and churn start to vary by team. How CEOs, COOs, and CROs write down how the record is supposed to look—and find the drift." />
+<link rel="canonical" href="https://buildwithbuoy.com/blog/when-the-crm-and-the-contract-disagree.html" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="icon" type="image/png" sizes="128x128" href="/favicon-128.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="article" />
+<meta property="og:title" content="When the CRM and the Contract Disagree, Which Number Do You Trust? | Buoy" />
+<meta property="og:description" content="When HubSpot and the contract disagree on amount, products, or dates, leadership&#x27;s ARR and churn start to vary by team. How CEOs, COOs, and CROs write down how the record is supposed to look—and find the drift." />
+<meta property="og:url" content="https://buildwithbuoy.com/blog/when-the-crm-and-the-contract-disagree.html" />
+<meta property="og:image" content="https://buildwithbuoy.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Buoy — Trust the numbers that drive your business." />
+<meta property="og:site_name" content="Buoy" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="When the CRM and the Contract Disagree, Which Number Do You Trust? | Buoy" />
+<meta name="twitter:description" content="When HubSpot and the contract disagree on amount, products, or dates, leadership&#x27;s ARR and churn start to vary by team. How CEOs, COOs, and CROs write down how the record is supposed to look—and find the drift." />
+<meta name="twitter:image" content="https://buildwithbuoy.com/assets/og-image.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#161513; --navy:#0F1F33; --paper:#F4F0E6; --slate:#4A5768; --oxblood:#8C3B32;
+  --line:rgba(22,21,19,0.18); --max:760px;
+}
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  margin:0; background:#fff; color:var(--ink);
+  font-family:Inter, sans-serif; font-size:17px; line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.serif{
+  font-family:Newsreader, serif; font-optical-sizing:auto; font-weight:500;
+  letter-spacing:-0.02em; margin:0; color:var(--ink);
+}
+a{ color:inherit; }
+.wrap{ max-width:var(--max); margin:0 auto; padding:0 32px; }
+img{ max-width:100%; display:block; }
+:focus-visible{ outline:2px solid var(--navy); outline-offset:3px; }
+
+header{
+  position:sticky; top:0; z-index:20;
+  background:#fff;
+  border-bottom:1px solid #E4DED0;
+}
+nav.wrap{ display:flex; align-items:center; justify-content:space-between; height:72px; max-width:1120px; }
+.brand{ display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); }
+.brand img{ height:32px; width:32px; flex:none; display:block; }
+.word{ font-family:Newsreader, serif; font-weight:500; font-size:26px; letter-spacing:-0.03em; line-height:1; text-transform:lowercase; }
+.dot{ display:inline-block; width:5px; height:5px; margin:0 0 11px 3px; border-radius:50%; background:var(--oxblood); vertical-align:middle; }
+.navlinks{ display:flex; align-items:center; gap:28px; }
+.navlinks a{ text-decoration:none; color:var(--ink); font-size:14px; }
+.navlinks a:hover{ color:var(--navy); }
+.nav-menu{
+  display:none; width:44px; height:44px; flex:none; padding:0;
+  border:1px solid var(--ink); background:transparent; color:var(--ink); cursor:pointer;
+  align-items:center; justify-content:center;
+}
+.nav-menu-bars, .nav-menu-bars::before, .nav-menu-bars::after{
+  display:block; width:16px; height:1.5px; background:currentColor; position:relative;
+}
+.nav-menu-bars::before, .nav-menu-bars::after{ content:""; position:absolute; left:0; }
+.nav-menu-bars::before{ top:-5px; }
+.nav-menu-bars::after{ top:5px; }
+.nav-menu[aria-expanded="true"] .nav-menu-bars{ background:transparent; }
+.nav-menu[aria-expanded="true"] .nav-menu-bars::before{ top:0; transform:rotate(45deg); }
+.nav-menu[aria-expanded="true"] .nav-menu-bars::after{ top:0; transform:rotate(-45deg); }
+.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  min-height:44px; padding:12px 18px; border-radius:0;
+  font-family:Inter, sans-serif; font-size:14px; font-weight:500;
+  white-space:nowrap; text-decoration:none; border:1px solid transparent; cursor:pointer;
+}
+.btn-primary{ background:var(--navy); color:var(--paper); }
+.btn-primary:hover{ background:#183049; }
+.navcta{ display:flex; gap:14px; align-items:center; }
+.nav-login{ text-decoration:none; color:var(--ink); font-size:14px; white-space:nowrap; }
+.nav-login:hover{ color:var(--navy); }
+.navlinks .nav-login{ display:none; }
+
+main{ padding:96px 0 96px; }
+.eyebrow{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:12px; letter-spacing:0.14em; text-transform:uppercase;
+  color:var(--slate); margin:0 0 12px;
+}
+.post-title{ font-size:48px; line-height:1.08; margin-bottom:14px; }
+.post-meta{
+  font-family:"JetBrains Mono", ui-monospace, monospace;
+  font-size:12px; letter-spacing:0.04em; color:var(--slate); margin-bottom:40px;
+}
+article.post-body{ max-width:620px; }
+article.post-body h2{ font-size:28px; margin:48px 0 14px; line-height:1.2; }
+article.post-body h3{ font-size:22px; margin:32px 0 10px; line-height:1.25; }
+article.post-body p{ margin:0 0 18px; }
+article.post-body a{ text-underline-offset:3px; }
+article.post-body ul, article.post-body ol{ margin:0 0 18px; padding-left:22px; }
+article.post-body li{ margin-bottom:8px; }
+article.post-body strong{ font-weight:600; }
+article.post-body blockquote{ margin:28px 0; padding:0 0 0 18px; border-left:2px solid var(--ink); color:var(--ink); font-family:Newsreader, serif; font-size:22px; line-height:1.35; font-weight:500; }
+article.post-body table{ width:100%; border-collapse:collapse; margin:0 0 22px; font-size:15px; }
+article.post-body th, article.post-body td{ border-bottom:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top; }
+article.post-body th{ font-family:"JetBrains Mono", ui-monospace, monospace; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; font-weight:500; color:var(--slate); }
+article.post-body td{ font-variant-numeric:tabular-nums; }
+article.post-body code{ font-family:"JetBrains Mono", ui-monospace, monospace; font-size:0.9em; background:#EBE6DA; padding:1px 5px; }
+article.post-body hr{ border:none; border-top:1px solid var(--line); margin:40px 0; }
+.table-wrap{ overflow-x:auto; margin:0 0 22px; }
+.table-wrap table{ width:100%; border-collapse:collapse; font-size:15px; }
+.table-wrap th, .table-wrap td{ text-align:left; padding:10px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+.table-wrap th{ font-family:"JetBrains Mono", ui-monospace, monospace; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; font-weight:500; color:var(--slate); }
+.table-wrap td{ font-variant-numeric:tabular-nums; }
+.post-cta{ background:var(--navy); color:var(--paper); padding:36px 32px; margin:56px 0 48px; }
+.post-cta h3,
+article.post-body .post-cta h3{ font-size:32px; line-height:1.15; color:var(--paper); margin:0 0 10px; max-width:22ch; font-weight:500; }
+.post-cta p{ color:var(--paper); margin:0 0 18px; }
+.post-cta .btn-primary{ background:var(--paper); color:var(--navy); }
+.post-cta .btn-primary:hover{ background:#fff; }
+.post-cta :focus-visible{ outline-color:var(--paper); }
+
+.post-list-item{ padding:28px 0; border-top:1px solid var(--line); }
+.post-list-item:first-of-type{ border-top:1px solid var(--line); }
+.post-list-item h2{ font-size:28px; line-height:1.2; margin-bottom:8px; }
+.post-list-item h2 a{ text-decoration:none; }
+.post-list-item h2 a:hover{ text-decoration:underline; text-underline-offset:3px; }
+.post-list-item p{ color:var(--slate); margin:0; }
+
+footer{ background:var(--paper); border-top:1px solid var(--line); padding:48px 0 28px; }
+footer .wrap{ display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:28px; max-width:1120px; }
+footer .word{ font-size:22px; }
+footer .fnote{ font-size:14px; color:var(--slate); margin-top:12px; max-width:46ch; line-height:1.5; }
+footer .fnav{ display:flex; gap:22px; flex-wrap:wrap; }
+footer .fnav a{ text-decoration:none; font-size:14px; color:var(--slate); }
+footer .fnav a:hover{ color:var(--ink); }
+.copyright{ font-size:12px; letter-spacing:0.04em; color:var(--slate); margin-top:28px; max-width:1120px; margin-left:auto; margin-right:auto; padding:0 32px; font-family:"JetBrains Mono", ui-monospace, monospace; }
+
+.hs-modal-overlay{ display:none; position:fixed; inset:0; z-index:1000; background:rgba(15,31,51,0.72); align-items:center; justify-content:center; padding:24px; }
+.hs-modal-overlay.open{ display:flex; }
+.hs-modal{ background:var(--paper); border-radius:0; width:100%; max-width:500px; max-height:88vh; overflow-y:auto; padding:36px 28px 28px; position:relative; border:1px solid var(--line); }
+.hs-modal-close{ position:absolute; top:8px; right:8px; width:44px; height:44px; background:none; border:none; font-size:26px; line-height:1; cursor:pointer; color:var(--ink); }
+.hs-modal h3{ font-size:28px; margin:0 0 8px; }
+.hs-modal p.sub{ color:var(--slate); font-size:15px; margin:0 0 20px; }
+
+@media (max-width: 720px){
+  nav.wrap{ flex-wrap:wrap; height:auto; padding-top:8px; padding-bottom:8px; row-gap:0; }
+  .nav-menu{ display:inline-flex; }
+  .navlinks{ display:none; order:3; width:100%; flex-direction:column; align-items:stretch; gap:0; padding:4px 0 8px; }
+  .navlinks.is-open{ display:flex; }
+  .navlinks a{ white-space:nowrap; min-height:44px; display:flex; align-items:center; padding:0 4px; }
+  .navcta .nav-login{ display:none; }
+  .navlinks.is-open .nav-login{ display:flex; }
+  footer .fnav{ width:100%; flex-wrap:wrap; overflow:visible; }
+  footer .fnav a{ white-space:nowrap; min-height:44px; display:inline-flex; align-items:center; padding:0 10px; }
+  .post-title{ font-size:36px; }
+  .wrap{ padding:0 20px; }
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "When the CRM and the Contract Disagree, Which Number Do You Trust?",
+  "description": "When HubSpot and the contract disagree on amount, products, or dates, leadership's ARR and churn start to vary by team. How CEOs, COOs, and CROs write down how the record is supposed to look—and find the drift.",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "author": {
+    "@type": "Organization",
+    "name": "Buoy"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Buoy",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://buildwithbuoy.com/logo-512.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://buildwithbuoy.com/blog/when-the-crm-and-the-contract-disagree.html"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What does it mean when the CRM and the contract disagree?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It means the HubSpot record for a closed deal, an amendment, or a renewal no longer matches the amount, products, or dates in the signed contract. The fields can still look complete. Leadership's ARR and churn then start to vary by team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does Closed-Won drift from the contract?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because deal close often records sales intent, while final amount, products, and dates are confirmed later—or changed by an amendment that never writes back to the CRM. Without a written model and owned conflict rules, the record stays full and becomes process-false."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need HubSpot to be the system of record for billing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always. You need the commercial facts the leadership team decides from to be CRM-true or explicitly linked, with an owned rule for when systems disagree. Report-derived NRR can live in Finance systems; inputs that disagree with the contract cannot."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a CRO or COO check first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pick a small Closed-Won set, including amendments and renewals, and compare amount, products, and dates to the contract. Disposition the repeated breaks before you buy another integration or add more required fields."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is Validation different from the Audit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Audit—available today—writes down how the process is supposed to work and dispositions the fields that feed it. Validation, a subscription, keeps checking records against that model and flags drift as reps work."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="/">
+      <img src="/assets/buoy-mark.svg" alt="Buoy">
+      <span class="word">buoy<span class="dot" aria-hidden="true"></span></span>
+    </a>
+    <div class="navlinks" id="site-nav">
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#product">Product</a>
+      <a href="/#story">Why Buoy</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a class="nav-login" href="https://admin.buildwithbuoy.com/admin/login">Log in</a>
+    </div>
+    <div class="navcta">
+      <button class="nav-menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="nav-menu-bars" aria-hidden="true"></span></button>
+      <a class="nav-login" href="https://admin.buildwithbuoy.com/admin/login">Log in</a>
+      <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
+    </div>
+  </nav>
+</header>
+<main>
+<div class="wrap">
+<p class="eyebrow">Published December 5, 2026</p>
+<h1 class="post-title">When the CRM and the Contract Disagree, Which Number Do You Trust?</h1>
+<p class="post-meta">By the Buoy team &middot; 8 min read</p>
+
+<article class="post-body">
+<p>Your team already agreed what a closed deal, an amendment, and a renewal should look like in HubSpot. Then the records drift from that agreement. The deal amount, the products, and the dates stop matching what was sold. Leadership's ARR and churn numbers start to vary by team. Trust the written process first; then trust the numbers.</p>
+<hr />
+<h2>The problem is not missing fields. It is drift.</h2>
+<p>Most companies already have fields for amount, product, and renewal date. They also have a signed contract. What they lack is a habit of noticing when the CRM record stops matching what the team agreed that record should show.</p>
+<p>That is CRM drift. It is not a cleanup problem, and it is not a reporting preference.</p>
+<ul>
+<li>A Closed-Won amount no longer matches the signed contract.</li>
+<li>The products on the deal no longer match what was sold—or what an amendment later changed.</li>
+<li>Start, end, or renewal dates no longer match the contract.</li>
+<li>So the leadership team hears a different ARR, or a different churn story, depending on which team is talking.</li>
+</ul>
+<p>Filled ≠ true. A Closed-Won with a placeholder product line and a blank renewal date will still light up a win-rate widget. It will poison commercial decisions for quarters.</p>
+<hr />
+<h2>Where the CRM and the contract come apart</h2>
+<p>Do not start with a systems diagram. Start with the three moments your process already named.</p>
+<table>
+<thead>
+<tr>
+<th>Moment</th>
+<th>What you agreed the CRM should show</th>
+<th>How the record usually drifts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Closed deal</strong></td>
+<td>Amount, products, and term the contract will hold</td>
+<td>Won on a soft amount; “TBD package”; the contract PDF sits outside HubSpot</td>
+</tr>
+<tr>
+<td><strong>Amendment</strong></td>
+<td>The changed products, amount, and dates, on the record leadership uses</td>
+<td>Billing or legal is updated; the CRM deal still shows the original sale</td>
+</tr>
+<tr>
+<td><strong>Renewal</strong></td>
+<td>Contract end and current commercial terms Finance and CS both recognize</td>
+<td>A spreadsheet calendar; a guessed date; or a blank field that still looks “complete” elsewhere</td>
+</tr>
+</tbody>
+</table>
+<p>None of this requires bad intent. A rep closes before the final paper is signed. An amendment is handled in a side thread. A required-field gate demands a renewal date, so someone enters close date + 365—not because the contract said so.</p>
+<p>Enforcement without a written model locks in theater: required “product” fields fill with “Other,” and seats become “1” for every package deal. The record looks finished. It is not true to the contract.</p>
+<hr />
+<h2>When ARR and churn start to vary by team</h2>
+<p>Once amount, products, and dates drift, the operating review becomes a translation meeting.</p>
+<p>Sales defends the Closed-Won amount still sitting on the deal. Finance defends the contract (or the amended billing record). CS works a renewal off a date that never matched either. Each team is acting in good faith. They are just no longer looking at the same commercial facts.</p>
+<p>That is when leadership's ARR and churn numbers start to depend on whom you ask. If your win rate looks healthy and your renewal room still argues about what was sold, you do not have a coaching problem first. You have records that drifted from the contract.</p>
+<p>Integrations help. They do not invent meaning. A nightly sync can copy a number and still leave you without a rule for what happens when the CRM and the contract disagree—who wins, who is told, and where the disagreement is visible.</p>
+<hr />
+<h2>One place this shows up: what was quoted vs what was provisioned</h2>
+<p>Sometimes the break is easy to see. The quote tool, or the entitlement record that follows it, says one package or seat count, and the CRM deal still shows what was sold in the first conversation. Mid-term changes never return to the record your leadership team uses.</p>
+<p>That is one supporting example, not a separate thesis. The pattern is the same as a closed deal, an amendment, or a renewal that no longer matches the contract. The record drifted from what you agreed it should show.</p>
+<hr />
+<h2>A fifteen-minute check you can run this week</h2>
+<p>Use this in a CRO, COO, and Finance working session. Sample a handful of Closed-Won deals from the last two quarters, plus any amendments and renewals in the same set.</p>
+<p>For each one, score Yes / No / Unknown against the contract (or the signed amendment):</p>
+<ol>
+<li>Does HubSpot show the <strong>same amount language</strong> the contract holds?</li>
+<li>Does HubSpot show the <strong>same products</strong> (and, if you track them, the same seats or units)?</li>
+<li>Do <strong>start, end, and renewal dates</strong> match the contract—and is commercial start explicit, not silently copied from close date unless that is the written rule?</li>
+<li>If something changed after Closed-Won, is the <strong>amendment visible</strong> on the CRM record leadership uses?</li>
+</ol>
+<p>Tally Unknown and No. You do not need a scored percentage. You need a backlog: every repeated No is a material property or a process decision waiting for Keep / Delete / Rule / Pending / Blocked.</p>
+<p>If more than a handful are Unknown, you do not have a cleanup problem you can “fix in the fields.” You have a visibility problem—the leadership team cannot even see the disagreement.</p>
+<p>Here is a stand-in, labeled as example data, not a customer story. Northwind closes a deal in HubSpot for a package and a start date the contract also names. An amendment later changes the products. Billing is updated. The CRM deal is not. In the next operating review, Sales still reports the original amount, Finance reports the amended figure, and CS is working a renewal off the old end date. The fields were full the whole time. The record had drifted from the contract.</p>
+<hr />
+<h2>Write the model down, then disposition the fields</h2>
+<p>This is a decision-foundation problem, not a dashboard problem. The Audit's two parts carry equal weight.</p>
+<p><strong>Top-down:</strong> write down how a closed deal, an amendment, and a renewal are supposed to look in the CRM. Name the decisions that depend on those records being true to the contract: ARR, churn, renewal Commit, expansion. Name which system owns each fact when the CRM and the contract disagree, and who is allowed to change the rule.</p>
+<p><strong>Bottom-up:</strong> inventory the material fields on the deal, company, and any commercial object you actually use—material means: if this lies, an executive decision gets worse. Disposition each one: Keep, with a written definition of good; Delete, if it fakes signal; Turn into a rule, if meaning should be derived or gated; Pending, on a named person; or Blocked, on a process decision (for example, Sales vs Finance on mid-term changes). Pending is not a parking lot. Blocked is not failure. Both beat keeping a field nobody will defend when ARR and churn disagree.</p>
+<p>Only then should you tighten gates, syncs, or required fields. Completeness without that model is how “Other” and close date + 365 get locked in.</p>
+<p>You do not need HubSpot to be the system of record for every billing line. You need the commercial facts the leadership team decides from—amount, products, dates—to be CRM-true or explicitly linked, with an owned rule for conflict. Report-derived NRR can live in Finance systems. Inputs that disagree with the contract cannot.</p>
+<hr />
+<h2>What good looks like</h2>
+<p>You do not need a fake match-rate. You need operating evidence:</p>
+<ul>
+<li>A written model of what a closed deal, an amendment, and a renewal should look like in the CRM</li>
+<li>Amount, products, and dates that Sales, Finance, and CS can point to without opening a private spreadsheet</li>
+<li>A named rule for conflict when the CRM and the contract disagree</li>
+<li>Amendments treated as first-class events on the record GTM uses—not only in billing or a legal folder</li>
+<li>Leaders (CRO, COO, Finance) owning contested meaning; RevOps implementing it</li>
+<li>Agreement that in-record flagging is built on this model, not before it</li>
+</ul>
+<p>If you cannot point to those, another report will not settle the argument. It will rehearse it.</p>
+<hr />
+<h2>What Buoy does in this picture (without the hard sell)</h2>
+<p>Buoy's team works with you, hands-on, to write down how your process is supposed to work and to find where HubSpot has drifted from it. The <strong>Audit</strong>—available today—does both parts equally: top-down, the model for a closed deal, an amendment, and a renewal; bottom-up, a disposition on every material property. You keep the docs.</p>
+<p><strong>Validation</strong> then flags when records drift from that model, in the HubSpot record, so small problems get caught today, not in next quarter's numbers. Subscribe to keep it right. Same login, more features.</p>
+<p>Leaders decide. RevOps runs the system. The buyer is the executive who needs ARR and churn to mean the same thing in every room.</p>
+<p>If the CRM and the contract disagree, do not start with another dashboard. Start with the written process, and with the records that drifted from it.</p>
+<p><strong>Soft next step:</strong> <a href="https://buildwithbuoy.com/">Let's chat</a> about the closed-deal, amendment, and renewal fields your ARR and churn actually depend on—before the next operating review becomes another translation meeting.</p>
+<hr />
+<h2>FAQ</h2>
+<h3>What does it mean when the CRM and the contract disagree?</h3>
+<p>It means the HubSpot record for a closed deal, an amendment, or a renewal no longer matches the amount, products, or dates in the signed contract. The fields can still look complete. Leadership's ARR and churn then start to vary by team.</p>
+<h3>Why does Closed-Won drift from the contract?</h3>
+<p>Because deal close often records sales intent, while final amount, products, and dates are confirmed later—or changed by an amendment that never writes back to the CRM. Without a written model and owned conflict rules, the record stays full and becomes process-false.</p>
+<h3>Do we need HubSpot to be the system of record for billing?</h3>
+<p>Not always. You need the commercial facts the leadership team decides from to be CRM-true or explicitly linked, with an owned rule for when systems disagree. Report-derived NRR can live in Finance systems; inputs that disagree with the contract cannot.</p>
+<h3>What should a CRO or COO check first?</h3>
+<p>Pick a small Closed-Won set, including amendments and renewals, and compare amount, products, and dates to the contract. Disposition the repeated breaks before you buy another integration or add more required fields.</p>
+<h3>How is Validation different from the Audit?</h3>
+<p>The Audit—available today—writes down how the process is supposed to work and dispositions the fields that feed it. Validation, a subscription, keeps checking records against that model and flags drift as reps work.</p>
+
+<div class="post-cta">
+  <h3>Can your leadership team trust the numbers?</h3>
+  <p>Let&rsquo;s chat about the closed-deal, amendment, and renewal fields your ARR and churn actually depend on&mdash;before the next operating review becomes another translation meeting.</p>
+  <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
+</div>
+</article>
+
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/">
+        <img src="/assets/buoy-mark.svg" alt="Buoy">
+        <span class="word">buoy<span class="dot" aria-hidden="true"></span></span>
+      </a>
+      <p class="fnote">Done with you, a small number of clients at a time: the Audit, with Included Access to the workspace; Validation and AI fields; and Sonar and Ask Buoy for your leadership team.</p>
+    </div>
+    <div class="fnav">
+      <a href="/#how-it-works">How it works</a>
+      <a href="/#product">Product</a>
+      <a href="/#story">Why Buoy</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/blog/">Blog</a>
+      <a href="https://admin.buildwithbuoy.com/admin/login">Log in</a>
+      <a href="mailto:alex@buildwithbuoy.com">alex@buildwithbuoy.com</a>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 Buoy.</p>
+</footer>
+
+<div class="hs-modal-overlay" id="hs-modal-overlay">
+  <div class="hs-modal" role="dialog" aria-modal="true" aria-labelledby="hs-modal-title">
+    <button class="hs-modal-close" onclick="closeAuditModal()" aria-label="Close">&times;</button>
+    <h3 id="hs-modal-title">Let's chat</h3>
+    <p class="sub">Tell us a bit about your business and we'll follow up to schedule a time.</p>
+    <div class="hs-form-frame" data-region="na2" data-form-id="8dd9daaf-2e19-460c-90ba-590573d0a90c" data-portal-id="247350596"></div>
+  </div>
+</div>
+<script src="https://js-na2.hsforms.net/forms/embed/247350596.js" defer></script>
+<script>
+  function openAuditModal(e){
+    if (e) e.preventDefault();
+    document.getElementById('hs-modal-overlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAuditModal(){
+    document.getElementById('hs-modal-overlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('hs-modal-overlay').addEventListener('click', function(e){
+    if (e.target === this) closeAuditModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Escape') return;
+    var menu = document.querySelector('.nav-menu');
+    if (menu && menu.getAttribute('aria-expanded') === 'true'){
+      setNavOpen(false);
+      menu.focus();
+      return;
+    }
+    closeAuditModal();
+  });
+  function setNavOpen(open){
+    var menu = document.querySelector('.nav-menu');
+    var nav = document.getElementById('site-nav');
+    if (!menu || !nav) return;
+    menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menu.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+    nav.classList.toggle('is-open', open);
+  }
+  var navMenu = document.querySelector('.nav-menu');
+  if (navMenu){
+    navMenu.addEventListener('click', function(){
+      var open = navMenu.getAttribute('aria-expanded') !== 'true';
+      setNavOpen(open);
+      if (open){
+        var first = document.querySelector('#site-nav a');
+        if (first) first.focus();
+      }
+    });
+  }
+</script>
+
+<!-- HubSpot tracking code -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/247350596.js"></script>
+</body>
+</html>
