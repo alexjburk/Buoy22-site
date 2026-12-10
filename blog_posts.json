@@ -117,5 +117,14 @@
     "date_display": "December 5, 2026",
     "excerpt": "Your team agreed what a closed deal, an amendment, and a renewal should look like in the CRM. Then the records drift from the contract—and ARR and churn start to depend on whom you ask.",
     "source": "calendar"
+  },
+  {
+    "slug": "what-is-crm-drift-definition-for-executives",
+    "title": "What Is CRM Drift? (Definition for Executives)",
+    "description": "CRM drift is the gradual gap between how GTM is supposed to run and what HubSpot records actually contain—fields stay filled, meaning softens, and leadership claims stop surviving drill-down.",
+    "date": "2026-12-10",
+    "date_display": "December 10, 2026",
+    "excerpt": "CRM drift is not empty fields. It is process-true language quietly rotting while dashboards stay green—until Commit, customer journey, and renewal claims need a translator in the leadership meeting.",
+    "source": "calendar"
   }
 ]
