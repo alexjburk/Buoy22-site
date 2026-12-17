@@ -74,6 +74,15 @@
     "source": "calendar"
   },
   {
+    "slug": "the-decision-foundation-audit-disposition-before-you-enforce-anything",
+    "title": "The Decision Foundation Audit: Agree on the Numbers, Then Clean Up What Feeds Them",
+    "description": "Decide which numbers your leadership team uses, agree on what they mean, then clean up every HubSpot property behind them. Enforce nothing until both halves are done.",
+    "date": "2026-10-15",
+    "date_display": "October 15, 2026",
+    "excerpt": "Decide which numbers your leadership team uses, agree on what they mean, then clean up every HubSpot property behind them. Enforce nothing until both halves are done.",
+    "source": "calendar"
+  },
+  {
     "slug": "the-five-dispositions-keep-delete-rule-pending-blocked",
     "title": "The Five Dispositions: Keep / Delete / Rule / Pending / Blocked",
     "description": "Give every HubSpot property behind your leadership numbers one honest outcome: Keep, Delete, Turn into a rule, Pending, or Blocked. Here's how to decide, and why cleanup is half the audit.",
@@ -89,6 +98,15 @@
     "date": "2026-11-05",
     "date_display": "November 5, 2026",
     "excerpt": "Closed-lost is a leadership dataset, not a checkbox. Disposition a coachable taxonomy in HubSpot\u2014or keep coaching from anecdotes while the customer journey and forecast learn the wrong lessons.",
+    "source": "calendar"
+  },
+  {
+    "slug": "close-date-honesty-the-quiet-killer-of-forecast-credibility",
+    "title": "Close Date Drift: When the Record Stops Matching the Process",
+    "description": "Close date drift happens when a HubSpot close date stops matching the process it is supposed to follow. How CEOs, COOs, and CROs write down what a close date means, who can move it, and what evidence a move needs.",
+    "date": "2026-11-10",
+    "date_display": "November 10, 2026",
+    "excerpt": "When a deal's close date has moved three times, which date do you plan on? Close date drift starts when the record stops following the process: what a close date means, who can move it, and what evidence a move needs.",
     "source": "calendar"
   },
   {
@@ -146,12 +164,12 @@
     "source": "calendar"
   },
   {
-    "slug": "the-decision-foundation-audit-disposition-before-you-enforce-anything",
-    "title": "The Decision Foundation Audit: Agree on the Numbers, Then Clean Up What Feeds Them",
-    "description": "Decide which numbers your leadership team uses, agree on what they mean, then clean up every HubSpot property behind them. Enforce nothing until both halves are done.",
-    "date": "2026-10-15",
-    "date_display": "October 15, 2026",
-    "excerpt": "Decide which numbers your leadership team uses, agree on what they mean, then clean up every HubSpot property behind them. Enforce nothing until both halves are done.",
+    "slug": "inside-a-hubspot-crm-audit-how-we-disposition-every-material-property",
+    "title": "Inside a HubSpot CRM Audit: How We Disposition Every Material Property",
+    "description": "A behind-the-scenes look at how a HubSpot Decision Foundation Audit dispositions every material property\u2014Keep, Delete, Rule, Pending, Blocked\u2014so CEOs, COOs, and CROs own the GTM model before enforcement.",
+    "date": "2026-12-17",
+    "date_display": "December 17, 2026",
+    "excerpt": "Inside the Decision Foundation Audit: how we name leadership decisions, inventory material HubSpot properties, and disposition each one so leadership owns meaning before anyone hardens gates.",
     "source": "calendar"
   }
 ]
