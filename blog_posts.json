@@ -110,6 +110,15 @@
     "source": "calendar"
   },
   {
+    "slug": "can-you-trust-your-new-pipeline-number",
+    "title": "Can You Trust Your New Pipeline Number? A Customer-Journey Check in HubSpot",
+    "description": "New pipeline is often the first number on the leadership slide and the first one challenged. Here's how to agree on what counts as new pipeline, then clean up the HubSpot properties behind it.",
+    "date": "2026-11-12",
+    "date_display": "November 12, 2026",
+    "excerpt": "Before you report new pipeline again, agree on what counts as new, which date it uses, and who owns it. Then clean up the HubSpot properties that feed it.",
+    "source": "calendar"
+  },
+  {
     "slug": "the-next-step-test-spotting-forecast-theater-in-15-minutes",
     "title": "The Next Step Test: Spotting Forecast Theater in 15 Minutes",
     "description": "Before you defend your forecast commit to your leadership team, spend 15 minutes reading the next steps on your biggest deals. If they're vague, your commit number isn't one you can trust yet.",
@@ -170,6 +179,15 @@
     "date": "2026-12-17",
     "date_display": "December 17, 2026",
     "excerpt": "Inside the Decision Foundation Audit: how we name leadership decisions, inventory material HubSpot properties, and disposition each one so leadership owns meaning before anyone hardens gates.",
+    "source": "calendar"
+  },
+  {
+    "slug": "native-hubspot-gates-vs-in-record-markers-what-leaders-should-expect",
+    "title": "Native HubSpot Gates vs In-Record Markers: What Leaders Should Expect",
+    "description": "Native HubSpot deal stage conditions and required fields are not the same as in-record honesty markers. What CEOs, COOs, and CROs should expect from each\u2014and when Validation fits.",
+    "date": "2026-12-22",
+    "date_display": "December 22, 2026",
+    "excerpt": "Native HubSpot gates block clicks. In-record markers flag drift while there\u2019s still time to act. Leaders need both sequenced after a dispositioned model\u2014not compliance theater on soft definitions.",
     "source": "calendar"
   }
 ]
