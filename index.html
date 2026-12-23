@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Buoy — Trust the numbers that drive your business.</title>
-<meta name="description" content="Buoy is a three-step managed service for leadership teams: audit the process and the CRM, keep every record true, and understand what the data means." />
-<meta property="og:title" content="Buoy — Trust the numbers that drive your business." />
-<meta property="og:description" content="Buoy is a three-step managed service for leadership teams: audit the process and the CRM, keep every record true, and understand what the data means." />
+<title>Buoy — Do you trust your CRM data to make GTM decisions?</title>
+<meta name="description" content="Buoy is the judged context layer for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today." />
+<meta property="og:title" content="Buoy — Do you trust your CRM data to make GTM decisions?" />
+<meta property="og:description" content="Buoy is the judged context layer for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://buildwithbuoy.com/" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Buoy — Trust the numbers that drive your business." />
-<meta name="twitter:description" content="Buoy is a three-step managed service for leadership teams: audit the process and the CRM, keep every record true, and understand what the data means." />
+<meta name="twitter:title" content="Buoy — Do you trust your CRM data to make GTM decisions?" />
+<meta name="twitter:description" content="Buoy is the judged context layer for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today." />
 <meta property="og:image" content="https://buildwithbuoy.com/assets/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Buoy — Trust the numbers that drive your business." />
+<meta property="og:image:alt" content="Buoy — Do you trust your CRM data to make GTM decisions?" />
 <meta name="twitter:image" content="https://buildwithbuoy.com/assets/og-image.png" />
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -24,82 +24,81 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --ink:#161513;
-  --navy:#0F1F33;
   --paper:#F4F0E6;
+  --cream:#FBF8F1;
+  --well:#ECE6D8;
+  --navy:#0F1F33;
   --slate:#4A5768;
-  --oxblood:#8C3B32;
-  --line:rgba(22,21,19,0.18);
-  --tint:#F3E4E1;
+  --line:rgba(15,31,51,0.10);
+  --ring:0 0 0 1px rgba(15,31,51,0.08), 0 1px 2px rgba(15,31,51,0.04);
+  --high:#A8402B;
+  --high-bg:#F3E0DB;
+  --mid:#7A5A12;
+  --mid-bg:#F3E8CF;
+  --ok:#3F6B4E;
+  --ok-bg:#E3EADF;
   --max:1120px;
 }
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{
   margin:0;
-  background:#fff;
-  color:var(--ink);
+  background:var(--paper);
+  color:var(--navy);
   font-family:Inter, sans-serif;
-  font-size:17px;
-  line-height:1.65;
+  font-size:16px;
+  line-height:1.6;
   -webkit-font-smoothing:antialiased;
 }
-h1,h2,h3,h4,.serif{
-  font-family:Newsreader, serif;
-  font-optical-sizing:auto;
-  font-weight:500;
-  letter-spacing:-0.02em;
+h1,h2,h3,h4{
+  font-family:Inter, sans-serif;
+  font-weight:600;
+  letter-spacing:-0.03em;
   margin:0;
-  color:var(--ink);
+  color:var(--navy);
 }
 a{color:inherit;}
 .wrap{max-width:var(--max); margin:0 auto; padding:0 40px;}
 img{max-width:100%; display:block;}
 :focus-visible{outline:2px solid var(--navy); outline-offset:3px;}
+.num, .metric, time, .count{
+  font-variant-numeric:tabular-nums;
+}
 
 header{
   position:sticky; top:0; z-index:20;
-  background:#fff;
-  border-bottom:1px solid #E4DED0;
+  background:var(--paper);
+  box-shadow:0 1px 0 var(--line);
 }
-#top,
-#problem,
-#how-it-works,
-#sonar,
-#product,
-#story,
-#proof,
-#pricing,
-#audit,
-#fields,
-#insights,
-#contact{
-  scroll-margin-top:89px;
+#top, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
+  scroll-margin-top:88px;
 }
 nav.wrap{
   display:flex; align-items:center; justify-content:space-between;
-  height:72px;
+  height:68px;
 }
-.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink);}
-.brand img{height:32px; width:32px; flex:none; display:block;}
+.brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--navy);}
+.brand img{height:28px; width:28px; flex:none; display:block;}
 .word{
-  font-family:Newsreader, serif; font-weight:500; font-size:26px;
+  font-family:Inter, sans-serif; font-weight:600; font-size:20px;
   letter-spacing:-0.03em; line-height:1; text-transform:lowercase;
 }
 .dot{
-  display:inline-block; width:5px; height:5px; margin:0 0 11px 3px;
-  border-radius:50%; background:var(--oxblood); vertical-align:middle;
+  display:inline-block; width:5px; height:5px; margin:0 0 8px 3px;
+  border-radius:50%; background:#8C3B32; vertical-align:middle;
 }
-.navlinks{display:flex; align-items:center; gap:28px;}
-.navlinks a{text-decoration:none; color:var(--ink); font-size:14px;}
-.navlinks a:hover{color:var(--navy);}
+.navlinks{display:flex; align-items:center; gap:24px;}
+.navlinks a{
+  text-decoration:none; color:var(--slate); font-size:14px; font-weight:500;
+}
 .nav-menu{
   display:none; width:44px; height:44px; flex:none; padding:0;
-  border:1px solid var(--ink); background:transparent; color:var(--ink); cursor:pointer;
+  border:0; background:transparent; color:var(--navy); cursor:pointer;
   align-items:center; justify-content:center;
+  box-shadow:var(--ring); border-radius:8px;
 }
 .nav-menu-bars, .nav-menu-bars::before, .nav-menu-bars::after{
   display:block; width:16px; height:1.5px; background:currentColor; position:relative;
@@ -112,407 +111,210 @@ nav.wrap{
 .nav-menu[aria-expanded="true"] .nav-menu-bars::after{top:0; transform:rotate(-45deg);}
 .btn{
   display:inline-flex; align-items:center; justify-content:center;
-  min-height:44px; padding:12px 18px; border-radius:0;
+  min-height:40px; padding:10px 16px; border-radius:8px;
   font-family:Inter, sans-serif; font-size:14px; font-weight:500;
-  white-space:nowrap; text-decoration:none; border:1px solid transparent; cursor:pointer;
+  white-space:nowrap; text-decoration:none; border:0; cursor:pointer;
 }
-.btn-primary{background:var(--navy); color:var(--paper);}
-.btn-primary:hover{background:#183049;}
-.btn-ghost{border-color:var(--ink); color:var(--ink); background:transparent;}
-.btn-ghost:hover{background:var(--navy); color:var(--paper);}
+.btn-primary{background:var(--navy); color:var(--cream);}
 .navcta{display:flex; gap:14px; align-items:center;}
-.nav-login{text-decoration:none; color:var(--ink); font-size:14px; white-space:nowrap;}
-.nav-login:hover{color:var(--navy);}
+.nav-login{text-decoration:none; color:var(--slate); font-size:14px; font-weight:500; white-space:nowrap;}
 .navlinks .nav-login{display:none;}
+.quiet-link{
+  display:inline-flex; align-items:center; gap:6px;
+  color:var(--navy); font-size:14px; font-weight:500;
+  text-decoration:none; min-height:40px;
+}
+.quiet-link .chev{display:inline-block;}
 
-.hero{padding:88px 0 72px; background:var(--paper);}
-.does{background:var(--paper); padding:0 0 72px; border-top:none;}
-.does p{margin:0; max-width:42em; font-size:22px; line-height:1.45; color:var(--ink);}
-.hero .wrap{display:grid; grid-template-columns:1fr; gap:48px; align-items:start;}
-.hero-copy{max-width:920px;}
+.hero{padding:72px 0 56px;}
+.hero .wrap{
+  display:grid; grid-template-columns:minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap:48px; align-items:start;
+}
 .eyebrow{
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.16em; text-transform:uppercase;
-  color:var(--slate); margin:0 0 18px;
+  font-size:12px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase;
+  color:var(--slate); margin:0 0 16px;
 }
-.hero h1{font-size:64px; line-height:1.02; letter-spacing:-0.03em;}
-.hero p.lede{font-size:18px; color:var(--slate); max-width:48ch; margin:22px 0 28px;}
-.hero .ctas{display:flex; gap:12px; flex-wrap:wrap;}
-.hero-visual{min-width:0; margin:0;}
-.journey-card{
-  background:#FBF8F1; border:1px solid #D9D2C2; border-radius:12px; overflow:hidden;
-  box-shadow:0 6px 14px rgba(15,31,51,.08), 0 1px 2px rgba(15,31,51,.06);
+.hero h1{font-size:48px; line-height:1.08; letter-spacing:-0.035em; max-width:14em;}
+.hero p.lede{font-size:17px; color:var(--slate); max-width:42ch; margin:20px 0 12px; line-height:1.55;}
+.hero .position{
+  font-size:14px; color:var(--navy); margin:0 0 24px; max-width:46ch; line-height:1.5;
 }
-.journey{display:block; width:100%; height:auto;}
-.journey-mobile{display:none;}
-.journey-frame{overflow:hidden;}
-.journey-head{
-  display:flex; align-items:flex-start; justify-content:space-between; gap:16px;
-  padding:16px 20px 14px; border-bottom:1px solid #D9D2C2;
+.hero .position strong{font-weight:600;}
+.hero .ctas{display:flex; gap:16px; flex-wrap:wrap; align-items:center;}
+
+.ledger{
+  background:var(--cream);
+  border-radius:12px;
+  box-shadow:var(--ring);
+  overflow:hidden;
 }
-.journey-title{margin:0 0 10px; font-size:16px; font-weight:600; color:#0F1F33; line-height:1.2;}
-.journey-toggle{display:inline-flex; border:1px solid #0F1F33;}
-.journey-toggle button{
-  appearance:none; border:0; background:transparent; color:#0F1F33;
-  font-family:Inter, sans-serif; font-size:14px; font-weight:500;
-  min-height:44px; padding:8px 16px; cursor:pointer;
+.ledger-bar{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:12px 16px; background:var(--well);
+  font-size:12px; color:var(--slate);
 }
-.journey-toggle button[aria-pressed="true"]{background:#0F1F33; color:#FBF8F1;}
-.journey-toggle button:focus-visible{outline:2px solid #0F1F33; outline-offset:2px;}
-.journey-caption{margin:8px 0 0; font-size:12px; line-height:1.4; color:#4A5768;}
-.journey-window{
-  margin:0; flex:none; background:#ECE6D8; border-radius:12px; padding:5px 12px;
-  font-size:13px; font-weight:500; color:#0F1F33; white-space:nowrap; line-height:1.3;
+.ledger-bar strong{color:var(--navy); font-weight:600;}
+.ledger-body{padding:18px 18px 16px;}
+.gap-meta{display:flex; align-items:center; gap:8px; margin:0 0 10px; font-size:13px; color:var(--slate);}
+.pill{
+  display:inline-flex; align-items:center;
+  min-height:22px; padding:2px 8px; border-radius:999px;
+  font-size:12px; font-weight:600; line-height:1.3;
 }
-.journey-only, .journey-gap{opacity:0; transition:opacity 300ms ease;}
-.journey-card.is-with .journey-only,
-.journey-card.is-with .journey-gap{opacity:1;}
-.journey-card.is-with .journey-span{stroke-dasharray:5 4;}
-.journey-card.is-with .journey-arc{stroke-dasharray:3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 4 3 11 8.94;}
-.journey-mobile .journey-flow{transform:translateY(16px);}
-.journey-mobile .journey-tail{transform:translateY(-156px);}
-.journey-mobile .journey-after-expansion{transform:translateY(-52px);}
-.journey-card.is-with .journey-mobile .journey-tail,
-.journey-card.is-with .journey-mobile .journey-after-expansion{transform:none;}
-@media (prefers-reduced-motion: reduce){
-  .journey-only, .journey-gap{transition:none;}
+.pill-high{color:var(--high); background:var(--high-bg);}
+.pill-mid{color:var(--mid); background:var(--mid-bg);}
+.pill-ok{color:var(--ok); background:var(--ok-bg);}
+.gap-finding{
+  margin:0 0 14px; font-size:18px; line-height:1.35; font-weight:600;
+  letter-spacing:-0.02em; color:var(--navy);
+}
+.gap-stat{
+  background:var(--well); border-radius:10px; padding:12px 14px; margin:0 0 14px;
+}
+.gap-stat .kicker{margin:0 0 4px; font-size:12px; color:var(--slate);}
+.gap-stat .metric{margin:0; font-size:28px; font-weight:600; letter-spacing:-0.03em; line-height:1.1;}
+.gap-stat .when{margin:4px 0 0; font-size:12px; color:var(--slate);}
+.rule-row{
+  display:flex; justify-content:space-between; align-items:flex-start; gap:12px;
+  padding:12px 0; box-shadow:0 1px 0 var(--line);
+}
+.rule-row:last-of-type{box-shadow:none;}
+.rule-name{margin:0; font-size:14px; font-weight:600;}
+.rule-sub{margin:2px 0 0; font-size:12px; color:var(--slate);}
+.rule-side{display:flex; align-items:center; gap:8px; flex:none; font-size:12px; color:var(--slate);}
+.reason{margin:12px 0 0; font-size:13px; color:var(--slate); line-height:1.45;}
+.seen{
+  display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:14px 0 0;
+}
+.seen div{background:var(--well); border-radius:8px; padding:10px 12px;}
+.seen .kicker{margin:0; font-size:11px; color:var(--slate);}
+.seen .metric{margin:2px 0 0; font-size:13px; font-weight:600;}
+.example-note{margin:10px 0 0; font-size:12px; color:var(--slate);}
+
+.section{padding:80px 0;}
+.section-head{max-width:40em; margin-bottom:36px;}
+.section-head h2{font-size:32px; line-height:1.15; letter-spacing:-0.03em;}
+.section-head p{color:var(--slate); font-size:16px; margin:12px 0 0; line-height:1.55;}
+.kicker-live, .kicker-next, .kicker-vision{
+  display:inline-flex; align-items:center;
+  min-height:22px; padding:2px 8px; border-radius:999px;
+  font-size:11px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase;
+}
+.kicker-live{color:var(--ok); background:var(--ok-bg);}
+.kicker-next{color:var(--mid); background:var(--mid-bg);}
+.kicker-vision{color:var(--slate); background:var(--well);}
+
+.problem-grid, .pillar-grid, .step-grid, .contrast-grid, .road-grid{
+  display:grid; gap:16px;
+}
+.problem-grid, .pillar-grid, .contrast-grid, .road-grid{grid-template-columns:repeat(3, 1fr);}
+.step-grid{grid-template-columns:1fr 1fr;}
+.card{
+  background:var(--cream); border-radius:12px; box-shadow:var(--ring);
+  padding:20px 20px 18px;
+}
+.card h3{font-size:18px; line-height:1.3; margin:0 0 8px;}
+.card p{margin:0; color:var(--slate); font-size:15px; line-height:1.5;}
+.card .step-label{margin:0 0 10px;}
+
+.product-split{
+  display:grid; grid-template-columns:1.1fr 0.9fr; gap:16px; align-items:start;
+}
+.journey-well{display:grid; gap:10px;}
+.stage-card{
+  background:var(--well); border-radius:10px; padding:12px 14px 12px 16px;
+  position:relative;
+}
+.stage-card.is-drift{box-shadow:inset 3px 0 0 var(--high);}
+.stage-top{display:flex; justify-content:space-between; gap:12px; align-items:baseline;}
+.stage-name{margin:0; font-size:14px; font-weight:600;}
+.stage-name span{font-weight:500; color:var(--slate); font-size:12px; margin-left:6px;}
+.stage-count{margin:0; font-size:20px; font-weight:600; letter-spacing:-0.03em;}
+.stage-meta{margin:4px 0 0; font-size:12px; color:var(--slate);}
+.rules-table{width:100%; border-collapse:collapse;}
+.rules-table th{
+  text-align:left; font-size:12px; font-weight:500; color:var(--slate);
+  background:var(--well); padding:10px 12px;
+}
+.rules-table td{
+  padding:0 12px; height:40px; font-size:13px; vertical-align:middle;
+  box-shadow:0 1px 0 var(--line);
+}
+.rules-table tr:last-child td{box-shadow:none;}
+.rules-table .need{text-align:right; font-variant-numeric:tabular-nums; color:var(--slate);}
+.table-wrap{overflow:hidden; border-radius:12px; background:var(--cream); box-shadow:var(--ring);}
+.table-head{padding:14px 16px 10px;}
+.table-head h3{font-size:16px; margin:0 0 4px;}
+.table-head p{margin:0; font-size:13px; color:var(--slate);}
+
+.contrast-col h3{font-size:16px;}
+.contrast-col.is-buoy{background:var(--navy); color:var(--cream);}
+.contrast-col.is-buoy h3, .contrast-col.is-buoy p{color:var(--cream);}
+.contrast-col.is-buoy p{color:rgba(251,248,241,0.82);}
+
+.road-card .when{margin:0 0 10px;}
+.road-card h3{margin-bottom:8px;}
+.north-star{
+  margin:20px 0 0; padding:16px 18px; background:var(--well); border-radius:12px;
+  font-size:14px; color:var(--navy); line-height:1.5;
 }
 
-.section{padding:96px 0; border-top:1px solid var(--line); background:#fff;}
-#proof{background:var(--paper);}
-.plans{background:var(--paper);}
-.fields, #pricing{background:var(--paper);}
-.why{background:var(--navy); color:var(--paper);}
-.why h2,
-.why .section-head p{color:var(--paper);}
-.why .section-head{margin-bottom:0;}
-.section-head p.why-next{margin-top:18px;}
-.fields .section-head, .insights .section-head{max-width:40em;}
-.pipe-caption{margin:0 0 16px; font-size:15px; line-height:1.45; color:var(--slate); max-width:46em;}
-.pipe-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; border:1px solid #D9D2C2; background:#fff;}
-.pipe{width:100%; border-collapse:collapse; background:#fff;}
-.pipe th, .pipe td{padding:11px 12px; text-align:left; vertical-align:middle; white-space:nowrap; border-bottom:1px solid #E4DED0;}
-.pipe .drift{display:inline-flex; align-items:baseline; justify-content:flex-end; gap:8px;}
-.pipe s{color:#4A5768; font-weight:400; text-decoration:line-through;}
-.pipe strong{font-weight:600; color:#0F1F33;}
-.pipe .pipe-title th{
-  font-family:Newsreader, serif; font-size:22px; font-weight:500; letter-spacing:-0.02em;
-  color:#0F1F33; background:#FBF8F1; padding:16px 14px; border-bottom:1px solid #D9D2C2;
-}
-.pipe thead tr:last-child th{
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; font-weight:500; letter-spacing:0.08em; text-transform:uppercase;
-  color:#4A5768; background:#fff; border-bottom:1px solid #0F1F33;
-}
-.pipe tbody th{font-size:14px; font-weight:500; color:var(--ink);}
-.pipe td{font-family:"JetBrains Mono", ui-monospace, monospace; font-size:13px; color:#0F1F33;}
-.pipe .num{text-align:right;}
-.pipe-sum th, .pipe-sum td{background:#F7F4EC; font-weight:600;}
-.pipe-sum th{font-size:14px;}
-.pipe tbody tr:last-child th, .pipe tbody tr:last-child td{border-bottom:none;}
-.pipe-note, .insight-note{margin:14px 0 0; font-size:12px; line-height:1.4; color:#4A5768;}
-.insight-grid{display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:stretch; margin-top:40px;}
-.insight-card{margin:0; padding:24px 22px 20px; border:1px solid #D9D2C2; background:#fff; display:flex; flex-direction:column; height:100%;}
-.insight-card h3{font-size:28px; line-height:1.15; margin:0 0 14px;}
-.insight-card ul{margin:0; padding:0 0 0 1.15em;}
-.insight-card li{margin:0 0 10px; font-size:15.5px; line-height:1.45; color:var(--ink);}
-.insight-card li:last-child{margin-bottom:0;}
-.anchor{display:block; position:relative; height:0;}
-.debate .section-head{max-width:none; margin-bottom:72px;}
-.debate .section-head h2{font-size:60px; line-height:1.02; letter-spacing:-0.03em; max-width:16em;}
-.debate .section-head p{font-size:18px; line-height:1.55; margin-top:28px; max-width:42em;}
-.debate .pull{margin-top:72px;}
-.debate .pull-promise{margin:28px 0 0;}
-.plan .stage-kicker{font-size:12px; line-height:1.4; letter-spacing:0.12em; margin:18px 0 0;}
-.plan-chat{
-  display:inline-flex; align-items:center; min-height:44px; margin-top:4px;
-  font-size:14px; font-weight:500; color:var(--navy);
-  text-decoration:underline; text-underline-offset:3px;
-}
-.plan-chat:hover{color:var(--ink);}
-.fnav-chat{
-  background:none; border:none; padding:0; margin:0; cursor:pointer;
-  font-family:Inter, sans-serif; font-size:14px; color:var(--slate);
-}
-.fnav-chat:hover{color:var(--ink);}
-.section-head{max-width:640px; margin-bottom:48px;}
-.step .section-head{max-width:44em;}
-.section-head h2{font-size:44px; line-height:1.08;}
-.section-head p{color:var(--slate); font-size:17px; margin:14px 0 0;}
-.section-head a{text-underline-offset:3px;}
-.step-num{
-  font-family:Newsreader, serif; font-weight:500; color:var(--navy);
-  margin-right:0.28em;
-}
-.cleanup{
-  display:grid; grid-template-columns:minmax(240px, 320px) 40px minmax(0, 1fr);
-  gap:8px 4px; align-items:center; margin:0;
-  background:#FBF8F1; border:1px solid #D9D2C2; padding:18px 18px 16px;
-}
-.cleanup-kicker{
-  margin:0 0 10px;
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:#4A5768;
-}
-.prop-list{list-style:none; margin:0; padding:0;}
-.prop-list li{
-  display:flex; justify-content:space-between; align-items:center; gap:12px;
-  padding:8px 0; border-top:1px solid #E4DED0; font-size:15px; line-height:1.3;
-}
-.prop-list li:first-child{border-top:none; padding-top:0;}
-.prop-list li:last-child{padding-bottom:0;}
-.prop-list .is-delete .prop-name{color:#4A5768; text-decoration:line-through;}
-.mark{
-  flex:none;
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.06em; text-transform:uppercase; line-height:1.3;
-  padding:3px 7px;
-}
-.mark-keep{color:#0F1F33; border:1px solid #0F1F33;}
-.mark-fix{color:#A8402B; background:#F3E0DB;}
-.mark-del{color:#4A5768; border:1px solid #C4BBA8;}
-.cleanup-arrow{display:flex; justify-content:center;}
-.cleanup-arrow svg{display:block;}
-.journey-shape{display:flex; align-items:flex-end; gap:14px; min-width:0;}
-.funnel-body{flex:1; min-width:0; max-width:520px;}
-.funnel-stages{
-  list-style:none; display:grid; grid-template-columns:repeat(4, minmax(0, 1fr));
-  gap:6px; margin:0 0 6px; padding:0;
-}
-.funnel-stages li{
-  margin:0; font-size:13px; font-weight:600; line-height:1.25; color:#0F1F33; text-align:center;
-}
-.funnel-svg{display:block; width:100%; height:96px;}
-.funnel-end{display:flex; align-items:center; gap:12px; flex:none; margin:0 0 4px;}
-.funnel-won{
-  margin:0; background:#0F1F33; color:#FBF8F1;
-  border-radius:999px; padding:10px 14px;
-  font-size:13px; font-weight:600; line-height:1.2; text-align:center;
-}
-.funnel-wheel{
-  position:relative; width:84px; height:84px; margin:0;
-  display:grid; place-items:center;
-}
-.funnel-wheel span{
-  position:relative; z-index:1;
-  font-size:13px; font-weight:600; line-height:1.15; color:#0F1F33; text-align:center;
-}
-.funnel-wheel svg{position:absolute; inset:0;}
-.record{
-  display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:0;
-}
-.record-card{
-  min-width:0; background:#fff; border:1px solid #D9D2C2; padding:16px 16px 14px;
-}
-.record-name{font-size:26px; line-height:1.15; margin:0 0 8px;}
-.check-list, .ext-list{list-style:none; margin:0; padding:0;}
-.check-list li, .ext-list li{
-  display:flex; align-items:center; gap:10px;
-  padding:8px 0; border-top:1px solid #E4DED0; font-size:14px; line-height:1.35;
-}
-.check-list li:first-child, .ext-list li:first-child{border-top:none;}
-.check-name{color:var(--ink);}
-.check-val{margin-left:auto; font-family:"JetBrains Mono", ui-monospace, monospace; font-size:13px; text-align:right;}
-.check-val.is-empty{color:#A8402B;}
-.dot{width:10px; height:10px; border-radius:50%; flex:none;}
-.dot-r{background:#A8402B;}
-.dot-y{background:#C4922A;}
-.dot-g{background:#2F6B4F;}
-.ext-list b{
-  margin-left:auto; font-weight:600; font-size:12px; letter-spacing:0.04em;
-  text-transform:uppercase; font-family:"JetBrains Mono", ui-monospace, monospace;
-}
-.ext-r b{color:#A8402B;}
-.ext-y b{color:#8A6416;}
-.ext-g b{color:#2F6B4F;}
-.ai-block{margin-top:16px; padding-top:12px; border-top:1px solid #D9D2C2;}
-.ai-line{display:flex; align-items:baseline; gap:8px; margin:0 0 8px; min-width:0;}
-.ai-line:last-child{margin-bottom:0;}
-.ai-tag{
-  flex:none; font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.06em; line-height:1.3;
-  background:#0F1F33; color:#FBF8F1; padding:2px 6px;
-}
-.ai-text{
-  min-width:0; font-size:14px; line-height:1.35; color:var(--ink);
-  clip-path:inset(0 100% 0 0); animation:ai-fill 0.7s ease forwards;
-}
-.ai-line:nth-child(2) .ai-text{animation-delay:0.35s;}
-.ai-line:nth-child(3) .ai-text{animation-delay:0.7s;}
-.ai-line:nth-child(4) .ai-text{animation-delay:1.05s;}
-@keyframes ai-fill{to{clip-path:inset(0 0 0 0);}}
-@media (prefers-reduced-motion: reduce){
-  .ai-text{animation:none; clip-path:none;}
-}
-.insight-prose{margin:0; font-size:15.5px; line-height:1.45; color:var(--ink);}
-.insight-prose p{margin:0 0 10px;}
-.insight-prose p:last-child{margin-bottom:0;}
+.start-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+.start-card{display:flex; flex-direction:column; height:100%;}
+.start-card .term{margin:0 0 8px; font-size:13px; color:var(--slate);}
+.start-card .start-cta{margin-top:auto; padding-top:16px;}
 
-.q-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:32px;}
-.rule-card{margin:0; padding:18px 18px 16px; border:1px solid var(--line); background:#fff;}
-.rule-card h4{font-size:22px; line-height:1.25; margin-bottom:8px;}
-.rule-card p{color:var(--slate); font-size:15.5px; margin:0;}
-.roi-prose{color:var(--ink); font-size:18px; margin:36px 0 0; max-width:46ch;}
+.final-cta{padding:88px 0; text-align:center;}
+.final-cta h2{font-size:36px; line-height:1.12; max-width:16em; margin:0 auto 12px;}
+.cta-sub{color:var(--slate); font-size:16px; max-width:40ch; margin:0 auto 24px;}
 
-.stages{display:grid; grid-template-columns:repeat(3, 1fr); gap:28px;}
-.stage{border-top:1px solid var(--ink); padding-top:18px;}
-.ico{display:block; width:28px; height:28px; color:var(--ink); margin-bottom:18px;}
-.stage-kicker{
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.12em; text-transform:uppercase;
-  color:var(--slate); margin:0 0 12px;
-}
-.stage .stage-kicker{min-height:2.6em;}
-.badge{
-  display:block; width:max-content; margin:0 0 12px;
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.12em; text-transform:uppercase;
-  color:var(--ink); border:1px solid var(--ink); padding:4px 8px;
-}
-.stage h3{font-size:26px; line-height:1.15; margin-bottom:12px;}
-.stage p{color:var(--slate); font-size:15px; margin:0;}
-.stage .badge{margin:0 0 12px; font-size:12px; color:var(--ink);}
-
-.pull{
-  margin:0 0 14px;
-  padding:0 0 0 16px;
-  border-left:2px solid var(--ink);
-  max-width:40em;
-}
-.pull p{
-  font-family:Newsreader, serif;
-  font-size:28px;
-  line-height:1.28;
-  color:var(--ink);
-  margin:0;
-}
-.pull-promise{
-  margin:0 0 36px;
-  max-width:40em;
-  font-size:17px;
-  color:var(--ink);
-}
-.problem-list{display:flex; flex-direction:column; gap:48px;}
-.problem-block{border-top:1px solid var(--ink); padding-top:18px; max-width:44em;}
-.problem-block h3{font-size:32px; line-height:1.15; margin:0 0 12px;}
-.problem-block p{color:var(--slate); font-size:17px; line-height:1.5; margin:0;}
-.problem-block .bridge{color:var(--ink); font-weight:600; margin:0 0 14px;}
-.outcome{
-  list-style:none;
-  margin:20px 0 0;
-  padding:4px 18px;
-  background:#fff;
-  border:1px solid var(--line);
-  max-width:40em;
-}
-.outcome li{
-  font-size:15px;
-  line-height:1.45;
-  color:var(--ink);
-  padding:12px 0;
-  border-top:1px solid var(--line);
-}
-.outcome li:first-child{border-top:none;}
-
-.story{background:var(--navy); color:var(--paper);}
-.story .wrap{padding-top:96px; padding-bottom:96px; max-width:760px;}
-.story h2{color:var(--paper); font-size:44px; line-height:1.08; margin-bottom:24px;}
-.story p{color:var(--paper); font-size:18px; margin:0 0 16px;}
-
-.prop-table{width:100%; border-collapse:collapse; margin:0 0 16px;}
-.prop-table th{
-  text-align:left; font-weight:500; font-size:12px; letter-spacing:0.08em; text-transform:uppercase;
-  font-family:"JetBrains Mono", ui-monospace, monospace; color:var(--slate);
-  padding:0 16px 12px 0; border-bottom:1px solid var(--ink);
-}
-.prop-table th span{display:block; font-size:12px; letter-spacing:0.04em; text-transform:none; margin-top:4px;}
-.prop-table td{
-  padding:16px 16px 16px 0; border-bottom:1px solid var(--line);
-  font-family:"JetBrains Mono", ui-monospace, monospace; font-variant-numeric:tabular-nums;
-  font-size:16px; color:var(--ink);
-}
-.prop-table td.serif{font-family:Newsreader, serif; font-size:20px; font-variant-numeric:normal;}
-.prop-table tbody tr:last-child td{border-bottom:1px solid var(--ink);}
-.stat-source{font-size:13px; color:var(--slate); margin:0;}
-
-.pricing-grid{
-  display:grid; grid-template-columns:repeat(3, 1fr); align-items:stretch;
-  border:1px solid var(--ink); background:#fff;
-}
-.tier{
-  display:flex; flex-direction:column; min-width:0;
-  padding:28px 16px 24px; border-right:1px solid var(--line);
-}
-.tier:last-child{border-right:none;}
-.tier .stage-kicker{margin:0 0 12px; min-height:2.6em;}
-.tier h3{font-size:28px; line-height:1.15; margin:0;}
-.price-slot{margin-top:16px;}
-.tier .price{
-  font-family:"JetBrains Mono", ui-monospace, monospace; font-variant-numeric:tabular-nums;
-  font-size:32px; letter-spacing:-0.03em; margin:0; color:var(--ink);
-}
-.tier .price small, .price-note{
-  display:block; margin:6px 0 0;
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.12em; text-transform:uppercase; color:var(--slate); font-weight:400;
-}
-.tier ul{list-style:none; padding:0; margin:20px 0 20px;}
-.tier li{font-size:14.5px; color:var(--slate); padding:10px 0; border-top:1px solid var(--line);}
-.tier .btn{margin-top:auto; align-self:flex-start;}
-.tier.is-start{position:relative;}
-.tier-flag{
-  position:absolute; top:0; left:16px; transform:translateY(-50%);
-  margin:0; padding:4px 8px; background:var(--navy); color:var(--paper);
-  font-family:Inter, sans-serif; font-size:12px; font-weight:600; line-height:1.3;
-}
-.tier-term{
-  margin:16px 0 0;
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:13px; letter-spacing:0.04em; color:var(--ink); font-weight:500;
-}
-.tier .blurb{margin:16px 0 28px; font-size:14px; line-height:1.45; color:var(--slate);}
-
-.final-cta{background:var(--navy); text-align:center; padding:104px 0;}
-.final-cta h2{font-size:52px; line-height:1.05; color:var(--paper); max-width:16ch; margin:0 auto 16px;}
-.cta-sub{color:var(--paper); font-size:17px; max-width:42ch; margin:0 auto 28px;}
-.final-cta .btn-primary{background:var(--paper); color:var(--navy);}
-.final-cta .btn-primary:hover{background:#fff;}
-.final-cta :focus-visible{outline-color:var(--paper);}
-
-footer{background:var(--paper); border-top:1px solid var(--line); padding:48px 0 24px;}
+footer{padding:40px 0 28px; box-shadow:0 -1px 0 var(--line);}
 footer .wrap{display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:28px;}
-footer .word{font-size:22px;}
 footer .fnote{font-size:14px; color:var(--slate); margin-top:12px; max-width:46ch; line-height:1.5;}
-footer .fnav{display:flex; gap:22px; flex-wrap:wrap;}
-footer .fnav a{text-decoration:none; font-size:14px; color:var(--slate);}
-footer .fnav a:hover{color:var(--ink);}
-.copyright{
-  font-family:"JetBrains Mono", ui-monospace, monospace;
-  font-size:12px; letter-spacing:0.04em; color:var(--slate); margin-top:28px;
+footer .fnav{display:flex; gap:20px; flex-wrap:wrap;}
+footer .fnav a, .fnav-chat{
+  text-decoration:none; font-size:14px; color:var(--slate); background:none; border:0; padding:0;
+  font-family:Inter, sans-serif; cursor:pointer;
 }
+.copyright{font-size:12px; color:var(--slate); margin-top:24px; font-variant-numeric:tabular-nums;}
 
 .hs-modal-overlay{
   display:none; position:fixed; inset:0; z-index:1000;
-  background:rgba(15,31,51,0.72);
+  background:rgba(15,31,51,0.56);
   align-items:center; justify-content:center; padding:24px;
 }
 .hs-modal-overlay.open{display:flex;}
 .hs-modal{
-  background:var(--paper); width:100%; max-width:500px;
-  max-height:88vh; overflow-y:auto; padding:36px 28px 28px; position:relative;
-  border:1px solid var(--line);
+  background:var(--cream); width:100%; max-width:500px;
+  max-height:min(88vh, 720px); overflow-y:auto; padding:36px 28px 28px; position:relative;
+  border-radius:12px; box-shadow:var(--ring);
 }
 .hs-modal-close{
   position:absolute; top:8px; right:8px; width:44px; height:44px;
-  background:none; border:none; font-size:26px; line-height:1; cursor:pointer; color:var(--ink);
+  background:none; border:none; font-size:26px; line-height:1; cursor:pointer; color:var(--navy);
 }
-.hs-modal h3{font-size:28px; margin:0 0 8px;}
+.hs-modal h3{font-size:24px; margin:0 0 8px;}
 .hs-modal p.sub{color:var(--slate); font-size:15px; margin:0 0 20px;}
 
+@media (prefers-reduced-motion: no-preference){
+  .btn, .navlinks a, .nav-login, .quiet-link, .quiet-link .chev, .fnav a, .fnav-chat, .nav-menu, .card, .stage-card{
+    transition:background-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+  }
+  .btn-primary:hover{background:#183049;}
+  .btn-primary:active{transform:translateY(1px);}
+  .navlinks a:hover, .nav-login:hover, .fnav a:hover, .fnav-chat:hover{color:var(--navy);}
+  .quiet-link:hover{text-decoration:underline; text-underline-offset:3px;}
+  .quiet-link:hover .chev{transform:translateX(3px);}
+  .card:hover, .stage-card:hover{box-shadow:0 0 0 1px rgba(15,31,51,0.12), 0 4px 10px rgba(15,31,51,0.06);}
+  .nav-menu:hover{background:var(--well);}
+}
+
 @media (max-width: 980px){
-  .hero h1{font-size:60px;}
-  .cleanup{grid-template-columns:1fr; gap:12px;}
-  .cleanup-arrow svg{transform:rotate(90deg);}
+  .hero .wrap, .product-split, .problem-grid, .pillar-grid, .contrast-grid, .road-grid, .step-grid, .start-grid{
+    grid-template-columns:1fr;
+  }
+  .hero h1{font-size:40px;}
 }
 @media (max-width: 720px){
   .wrap{padding:0 20px;}
@@ -523,85 +325,19 @@ footer .fnav a:hover{color:var(--ink);}
   .navlinks a{white-space:nowrap; min-height:44px; display:flex; align-items:center; padding:0 4px;}
   .navcta .nav-login{display:none;}
   .navlinks.is-open .nav-login{display:flex;}
-  footer .fnav{width:100%; flex-wrap:wrap; overflow:visible;}
-  footer .fnav a{white-space:nowrap; min-height:44px; display:inline-flex; align-items:center; padding:0 10px;}
-  .hero{padding:48px 0 40px;}
-  .does{padding:0 0 48px;}
-  .does p{font-size:18px;}
-  .hero .wrap{grid-template-columns:1fr; gap:36px;}
-  .hero h1{font-size:44px;}
-  .section{padding:64px 0;}
-  .section-head h2, .story h2{font-size:34px;}
-  .pull p{font-size:22px;}
-  .debate .section-head{margin-bottom:40px;}
-  .debate .section-head h2{font-size:42px;}
-  .debate .pull{margin-top:48px;}
-  .problem-block h3{font-size:26px;}
-  .fnav-chat{min-height:44px; display:inline-flex; align-items:center; padding:0 10px;}
-  .final-cta{padding:72px 0;}
-  .final-cta h2{font-size:36px;}
-  .stages, .q-grid, .pricing-grid, .insight-grid, .record{grid-template-columns:1fr;}
-  .cleanup{grid-template-columns:1fr; gap:14px; padding:16px;}
-  .cleanup-arrow svg{transform:rotate(90deg);}
-  .journey-shape{flex-direction:column; align-items:stretch; gap:10px;}
-  .funnel-body{max-width:none;}
-  .funnel-svg{display:none;}
-  .funnel-end{flex-direction:column; align-items:center; gap:10px; margin:0;}
-  .funnel-stages{display:flex; flex-direction:column; align-items:center; width:100%; gap:8px; margin:0;}
-  .funnel-stages li{
-    width:100%; padding:8px 10px; border:1px solid #0F1F33; background:#fff;
+  footer .fnav{width:100%;}
+  footer .fnav a, .fnav-chat{white-space:nowrap; min-height:44px; display:inline-flex; align-items:center; padding:0 10px;}
+  .hero{padding:40px 0 32px;}
+  .hero h1{font-size:32px;}
+  .section{padding:56px 0;}
+  .section-head h2, .final-cta h2{font-size:28px;}
+  .final-cta{padding:64px 0;}
+  .seen{grid-template-columns:1fr;}
+  .rule-row{flex-direction:column;}
+  #top, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
+    scroll-margin-top:76px;
   }
-  .funnel-stages li:nth-child(2){width:86%;}
-  .funnel-stages li:nth-child(3){width:72%;}
-  .funnel-stages li:nth-child(4){width:58%;}
-  .funnel-won{width:auto; min-width:42%; margin:0; border-radius:18px; white-space:nowrap;}
-  .funnel-wheel{margin:4px 0 0;}
-  .pipe-scroll{overflow:visible; border:0;}
-  .pipe, .pipe thead, .pipe tbody, .pipe tr, .pipe th, .pipe td{display:block; width:auto;}
-  .pipe thead tr:last-child{display:none;}
-  .pipe tbody tr{border:1px solid #D9D2C2; margin:0 0 12px; background:#fff;}
-  .pipe tbody td:empty{display:none;}
-  .pipe tbody th{background:#FBF8F1; font-size:16px; white-space:normal;}
-  .pipe tbody td{
-    display:flex; justify-content:space-between; align-items:baseline; gap:12px;
-    white-space:normal; text-align:right;
-  }
-  .pipe tbody td::before{
-    content:attr(data-label);
-    font-family:Inter, sans-serif; font-size:12px; font-weight:500; letter-spacing:0.04em;
-    text-transform:uppercase; color:#4A5768; text-align:left;
-  }
-  .pipe .drift{flex-direction:column; align-items:flex-end; gap:2px;}
-  .pipe-sum{background:#F7F4EC;}
-  .tier{border-right:none; border-top:1px solid var(--line);}
-  .tier:first-child{border-top:none;}
-  .stage .stage-kicker{min-height:0;}
-  .story .wrap{padding-top:64px; padding-bottom:64px;}
-  .hero-visual{margin-left:-20px; margin-right:-20px;}
-  .journey-card{border-radius:0; border-left:none; border-right:none; box-shadow:none;}
-  .journey-desktop{display:none;}
-  .journey-mobile{display:block;}
-  .journey-head{flex-wrap:wrap; gap:10px; padding:14px 16px 12px;}
-  .journey-head-copy{width:100%;}
-  .journey-toggle{display:flex; width:100%;}
-  .journey-toggle button{flex:1; min-height:44px;}
-  .journey-window{position:absolute; top:14px; right:16px; font-size:12px;}
-  .journey-head{position:relative; padding-top:14px;}
-  .journey-title{padding-right:132px;}
-  #top,
-  #problem,
-  #how-it-works,
-  #sonar,
-  #product,
-  #story,
-  #proof,
-  #pricing,
-  #audit,
-  #fields,
-  #insights,
-  #contact{
-    scroll-margin-top:77px;
-  }
+  .hs-modal{max-height:92vh; padding:28px 20px 24px;}
 }
 </style>
 </head>
@@ -615,7 +351,7 @@ footer .fnav a:hover{color:var(--ink);}
     </a>
     <div class="navlinks" id="site-nav">
       <a href="#how-it-works">How it works</a>
-      <a href="#pricing">Plans</a>
+      <a href="#roadmap">Where we&rsquo;re headed</a>
       <a href="/blog/">Blog</a>
       <a class="nav-login" href="https://admin.buildwithbuoy.com/admin/login">Log in</a>
     </div>
@@ -630,523 +366,271 @@ footer .fnav a:hover{color:var(--ink);}
 <section class="hero" id="top">
   <div class="wrap">
     <div class="hero-copy">
-      <p class="eyebrow reveal">For Series A, B and PE-backed Growth stage companies</p>
-      <h1 class="reveal d1">Trust the numbers that drive your business.</h1>
-      <p class="lede reveal d2">Buoy keeps your CRM data right, so leaders can stop arguing about the numbers and start making confident decisions.</p>
-      <div class="ctas reveal d3">
+      <p class="eyebrow">PROCESS TRUTH FOR YOUR CRM</p>
+      <h1>Do you trust your CRM data to make GTM decisions?</h1>
+      <p class="lede">Every team walks into the leadership meeting with a different number. Buoy documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today&mdash;so you argue less about who is right and decide faster on process, people, and strategy.</p>
+      <p class="position">Today, Buoy is the <strong>judged context layer for your CRM</strong>. The North Star is your <strong>CRM &amp; data architect</strong>.</p>
+      <div class="ctas">
         <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
-        <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
+        <a class="quiet-link" href="#how-it-works">See how it works <span class="chev" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
-    <figure class="hero-visual reveal d2">
-      <div class="journey-card" id="journey-card">
-        <div class="journey-head">
-          <div class="journey-head-copy">
-            <p class="journey-title">Revenue journey</p>
-            <div class="journey-toggle" role="group" aria-label="Revenue journey view">
-              <button type="button" id="journey-without" aria-pressed="true">Without Buoy</button>
-              <button type="button" id="journey-with" aria-pressed="false">With Buoy</button>
+    <figure class="hero-visual" style="margin:0;">
+      <div class="ledger" aria-label="Example Gap detail from the Northwind CRM portal">
+        <div class="ledger-bar">
+          <span>Gaps / Gap detail</span>
+          <strong>Northwind</strong>
+        </div>
+        <div class="ledger-body">
+          <p class="gap-meta"><span class="pill pill-mid">Medium</span> Opportunity</p>
+          <p class="gap-finding">Deal amount is filled on 88% of the 1,204 records at or past Opportunity. That number leaves out the rest.</p>
+          <div class="gap-stat">
+            <p class="kicker">Records that drift here</p>
+            <p class="metric">143</p>
+            <p class="when">Checked Dec 16, 9:58 PM ET</p>
+          </div>
+          <div class="rule-row">
+            <div>
+              <p class="rule-name">Deal amount is filled in</p>
+              <p class="rule-sub">Deals &middot; checks that deal amount has a value</p>
             </div>
-            <p class="journey-caption" id="journey-caption">What the dashboard shows.</p>
+            <div class="rule-side"><span class="pill pill-ok">On</span> <span class="num">143 records need a fix</span></div>
           </div>
-          <p class="journey-window">Last 12 months</p>
-        </div>
-        <div class="journey-frame" id="journey-frame">
-        <svg class="journey journey-desktop" viewBox="0 48 1040 470" width="1040" height="470" role="img" aria-label="Revenue journey, last 12 months. MQL 1,000. Meeting booked 680, 68 percent, about 3 days. Meeting completed 456, 67 percent, about 5 days. Pipeline 255, 56 percent, about 2 days. Closed won 59, ACV 18 thousand dollars, new ARR plus 1.0 million, 23 percent, about 32 days. Starting ARR 14.0 million. Upgrades plus 1.4 million. Downgrades minus 0.4 million. Churn minus 0.7 million. Net revenue retention 102 percent. Gross revenue retention 92 percent. Ending ARR 15.3 million, including plus 1.0 million new ARR." xmlns="http://www.w3.org/2000/svg">
-        <g class="journey-only" aria-hidden="true">
-        <rect x="20" y="56" width="458" height="28" rx="14" fill="#F3E0DB"/>
-        <circle cx="36" cy="70" r="8" fill="#A8402B"/>
-        <text x="36" y="74" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#F3E0DB">!</text>
-        <text x="50" y="74" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#A8402B">Drift</text>
-        <text x="96" y="74" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#A8402B">3 rules flag 60 records · 2 steps not tracked</text>
-        </g>
-        <line x1="64" y1="196" x2="64" y2="335.4" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
-        <line x1="176" y1="196" x2="176" y2="323.5" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
-        <line x1="318" y1="196" x2="318" y2="308.4" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
-        <line x1="452" y1="196" x2="452" y2="294.1" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
-        <line x1="564" y1="216" x2="564" y2="248.0" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
-        <line x1="764.4" y1="164" x2="764.4" y2="202.3" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
-        <line x1="1011.6" y1="132" x2="1011.6" y2="202.3" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
-        <path d="M 40 214 L 528 250 M 40 338 L 528 286 M 40 214 L 40 338" fill="none" stroke="#0F1F33" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
-        <rect x="528" y="250" width="72" height="36" rx="18" fill="#0F1F33"/>
-        <text x="564" y="273" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#FBF8F1">59</text>
-        <path class="journey-span" d="M 582 250 L 814.0 198 M 582 286 L 814.0 338 M 814.0 198 L 814.0 338" fill="none" stroke="#0F1F33" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="888" cy="268" r="74" fill="none" stroke="#0F1F33" stroke-width="1.25"/>
-        <circle cx="888" cy="268" r="50" fill="none" stroke="#C4BBA8" stroke-width="1.25"/>
-        <path class="journey-arc" d="M 1011.6 202.3 A 140.0 140.0 0 0 0 764.4 202.3" fill="none" stroke="#4A5768" stroke-width="1.15" stroke-dasharray="3 4" stroke-linecap="round"/>
-        <line x1="935.0" y1="250.9" x2="957.5" y2="242.7" stroke="#C4BBA8" stroke-width="1.15" stroke-linecap="round"/>
-        <line x1="849.7" y1="235.9" x2="831.3" y2="220.4" stroke="#C4BBA8" stroke-width="1.15" stroke-linecap="round"/>
-        <line x1="879.3" y1="317.2" x2="875.2" y2="340.9" stroke="#C4BBA8" stroke-width="1.15" stroke-linecap="round"/>
-        <text x="64" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">MQL</text>
-        <text x="64" y="186" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">1,000</text>
-        <text x="176" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Meeting booked</text>
-        <text x="176" y="186" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">680</text>
-        <text x="318" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Meeting completed</text>
-        <text x="318" y="186" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">456</text>
-        <text x="452" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Pipeline</text>
-        <text x="452" y="186" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">255</text>
-        <text x="564" y="168" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Closed won</text>
-        <text x="564" y="186" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#0F1F33">ACV $18k</text>
-        <text x="564" y="204" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#0F1F33">New ARR +$1.0M</text>
-        <g class="journey-gap" aria-hidden="true">
-        <text x="698" y="252" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Onboarding</text>
-        <text x="698" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Not tracked</text>
-        </g>
-        <text x="764.4" y="132" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Starting ARR</text>
-        <text x="764.4" y="150" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">$14.0M</text>
-        <text x="1024" y="78" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Ending ARR</text>
-        <text x="1024" y="96" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">$15.3M</text>
-        <text x="1024" y="116" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">incl. +$1.0M new</text>
-        <g class="journey-only" aria-hidden="true"><title>Estimated potential impact: 30 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 65% to 71%. This range estimates how much data errors could move the rate.</title>
-        <circle cx="74.0" cy="270.6885245901639" r="4" fill="#A8402B"/>
-        </g>
-        <text x="120.0" y="274.6885245901639" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 68% →</text>
-        <text x="247.0" y="272.60655737704917" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 67% →</text>
-        <g class="journey-only" aria-hidden="true"><title>Estimated potential impact: 18 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 52% to 60%. This range estimates how much data errors could move the rate.</title>
-        <circle cx="339.0" cy="266.344262295082" r="4" fill="#A8402B"/>
-        </g>
-        <text x="385.0" y="270.344262295082" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 56% →</text>
-        <g class="journey-only" aria-hidden="true"><title>Estimated potential impact: 12 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 18% to 28%. This range estimates how much data errors could move the rate.</title>
-        <circle cx="444.0" cy="264.62295081967216" r="4" fill="#A8402B"/>
-        </g>
-        <text x="490.0" y="268.62295081967216" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 23% →</text>
-        <text x="120.0" y="362" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#4A5768">← ~3d →</text>
-        <g class="journey-only" aria-hidden="true"><title>Estimated potential impact: 30 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 65% to 71%. This range estimates how much data errors could move the rate.</title>
-        <text x="120.0" y="382" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">30 records · ±3 pts</text>
-        </g>
-        <text x="247.0" y="362" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#4A5768">← ~5d →</text>
-        <text x="385.0" y="362" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#4A5768">← ~2d →</text>
-        <g class="journey-only" aria-hidden="true"><title>Estimated potential impact: 18 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 52% to 60%. This range estimates how much data errors could move the rate.</title>
-        <text x="369.0" y="382" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">18 records · ±4 pts</text>
-        </g>
-        <text x="490.0" y="362" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#4A5768">← ~32d →</text>
-        <g class="journey-only" aria-hidden="true"><title>Estimated potential impact: 12 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 18% to 28%. This range estimates how much data errors could move the rate.</title>
-        <text x="512.0" y="382" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">12 records · ±5 pts</text>
-        </g>
-        <text x="888" y="244" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0F1F33">Recurring</text>
-        <text x="888" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#0F1F33">revenue</text>
-        <text x="888" y="288" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">NRR 102%</text>
-        <text x="888" y="308" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">GRR 92%</text>
-        <text x="888" y="160" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Upgrades</text>
-        <text x="888" y="180" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#0F1F33">+$1.4M</text>
-        <g class="journey-gap" aria-hidden="true">
-        <circle cx="888" cy="198" r="6" fill="none" stroke="#4A5768" stroke-width="1.15" stroke-dasharray="2 2"/>
-        <path d="M 752 188 L 881 196" fill="none" stroke="#4A5768" stroke-width="1" stroke-linecap="round"/>
-        <text x="740" y="180" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Expansion stage</text>
-        <text x="740" y="196" text-anchor="end" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Not tracked</text>
-        </g>
-        <text x="843.8" y="371.4" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Churn</text>
-        <text x="843.8" y="391.4" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#0F1F33">−$0.7M</text>
-        <text x="987.5" y="329.1" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Downgrades</text>
-        <text x="987.5" y="349.1" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#0F1F33">−$0.4M</text>
-        <g class="journey-only" aria-hidden="true">
-        <text x="20" y="416" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">± pts = estimated potential impact</text>
-        <text x="20" y="436" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Ranges are estimates based on records that fail your rules. They show possible impact, not a promise about any figure.</text>
-        <text x="20" y="456" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Not tracked = no stage or field in the CRM captures this step.</text>
-        </g>
-        </svg>
-        <svg class="journey journey-mobile" viewBox="0 46 360 1260" width="360" height="1260" role="img" aria-label="Revenue journey, last 12 months. MQL 1,000. Meeting booked 680, 68 percent, about 3 days. Meeting completed 456, 67 percent, about 5 days. Pipeline 255, 56 percent, about 2 days. Closed won 59, ACV 18 thousand dollars, new ARR plus 1.0 million, 23 percent, about 32 days. Starting ARR 14.0 million. Upgrades plus 1.4 million. Downgrades minus 0.4 million. Churn minus 0.7 million. Net revenue retention 102 percent. Gross revenue retention 92 percent. Ending ARR 15.3 million, including plus 1.0 million new ARR." xmlns="http://www.w3.org/2000/svg">
-        <g class="journey-only" aria-hidden="true">
-        <rect x="12" y="52" width="336" height="52" rx="16" fill="#F3E0DB"/>
-        <circle cx="28" cy="70" r="8" fill="#A8402B"/>
-        <text x="28" y="74" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#F3E0DB">!</text>
-        <text x="44" y="66" text-anchor="start" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#A8402B">Drift</text>
-        <text x="90" y="66" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">3 rules flag 60 records</text>
-        <text x="44" y="90" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">· 2 steps not tracked</text>
-        </g>
-        <g class="journey-flow">
-        <text x="16" y="112" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">MQL</text>
-        <text x="344" y="112" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">1,000</text>
-        <line x1="16" y1="128" x2="344" y2="128" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="152" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Meeting booked</text>
-        <text x="344" y="152" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">680</text>
-        <g class="journey-only" aria-hidden="true">
-        <title>Estimated potential impact: 30 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 65% to 71%. This range estimates how much data errors could move the rate.</title>
-        <circle cx="28" cy="170" r="4" fill="#A8402B"/>
-        </g>
-        <text x="40" y="174" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 68% →</text>
-        <text x="16" y="194" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#4A5768">← ~3d →</text>
-        <g class="journey-only" aria-hidden="true">
-        <title>Estimated potential impact: 30 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 65% to 71%. This range estimates how much data errors could move the rate.</title>
-        <text x="16" y="214" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">30 records · ±3 pts</text>
-        </g>
-        <line x1="16" y1="230" x2="344" y2="230" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="254" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Meeting completed</text>
-        <text x="344" y="254" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">456</text>
-        <text x="40" y="276" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 67% →</text>
-        <text x="16" y="296" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#4A5768">← ~5d →</text>
-        <line x1="16" y1="312" x2="344" y2="312" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="336" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Pipeline</text>
-        <text x="344" y="336" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">255</text>
-        <g class="journey-only" aria-hidden="true">
-        <title>Estimated potential impact: 18 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 52% to 60%. This range estimates how much data errors could move the rate.</title>
-        <circle cx="28" cy="354" r="4" fill="#A8402B"/>
-        </g>
-        <text x="40" y="358" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 56% →</text>
-        <text x="16" y="378" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#4A5768">← ~2d →</text>
-        <g class="journey-only" aria-hidden="true">
-        <title>Estimated potential impact: 18 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 52% to 60%. This range estimates how much data errors could move the rate.</title>
-        <text x="16" y="398" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">18 records · ±4 pts</text>
-        </g>
-        <line x1="16" y1="414" x2="344" y2="414" stroke="#D9D2C2" stroke-width="1"/>
-        <rect x="12" y="428" width="336" height="76" rx="16" fill="#0F1F33"/>
-        <text x="28" y="456" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#FBF8F1">Closed won</text>
-        <text x="332" y="456" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="16" font-weight="500" fill="#FBF8F1">59</text>
-        <text x="28" y="482" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#FBF8F1">ACV $18k</text>
-        <text x="332" y="482" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#FBF8F1">New ARR +$1.0M</text>
-        <g class="journey-only" aria-hidden="true">
-        <title>Estimated potential impact: 12 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 18% to 28%. This range estimates how much data errors could move the rate.</title>
-        <circle cx="28" cy="520" r="4" fill="#A8402B"/>
-        </g>
-        <text x="40" y="524" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#0F1F33">← 23% →</text>
-        <text x="16" y="544" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#4A5768">← ~32d →</text>
-        <g class="journey-only" aria-hidden="true">
-        <title>Estimated potential impact: 12 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 18% to 28%. This range estimates how much data errors could move the rate.</title>
-        <text x="16" y="564" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#A8402B">12 records · ±5 pts</text>
-        </g>
-        <line x1="16" y1="580" x2="344" y2="580" stroke="#D9D2C2" stroke-width="1"/>
-        <g class="journey-gap" aria-hidden="true">
-        <path d="M 148 594 L 206 594 L 268 628 L 112 628 Z" fill="none" stroke="#4A5768" stroke-width="1.25" stroke-dasharray="4 3" stroke-linejoin="round" stroke-linecap="round"/>
-        <rect x="12" y="640" width="336" height="56" rx="16" fill="none" stroke="#4A5768" stroke-width="1.25" stroke-dasharray="4 3"/>
-        <text x="28" y="664" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Onboarding</text>
-        <text x="28" y="684" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Not tracked</text>
-        </g>
-        <g class="journey-tail">
-        <text x="16" y="760" text-anchor="start" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="500" fill="#4A5768">RETAIN AND GROW</text>
-        <text x="16" y="788" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Starting ARR</text>
-        <text x="344" y="788" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">$14.0M</text>
-        <line x1="16" y1="804" x2="344" y2="804" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="828" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Upgrades</text>
-        <text x="344" y="828" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">+$1.4M</text>
-        <line x1="16" y1="844" x2="344" y2="844" stroke="#D9D2C2" stroke-width="1"/>
-        <g class="journey-gap" aria-hidden="true">
-        <rect x="16" y="856" width="328" height="44" rx="8" fill="none" stroke="#4A5768" stroke-width="1.15" stroke-dasharray="4 3"/>
-        <text x="28" y="874" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F1F33">Expansion stage</text>
-        <text x="28" y="890" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Not tracked</text>
-        </g>
-        <g class="journey-after-expansion">
-        <text x="16" y="920" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Downgrades</text>
-        <text x="344" y="920" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">−$0.4M</text>
-        <line x1="16" y1="936" x2="344" y2="936" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="960" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Churn</text>
-        <text x="344" y="960" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">−$0.7M</text>
-        <line x1="16" y1="976" x2="344" y2="976" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="1000" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">NRR</text>
-        <text x="344" y="1000" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">102%</text>
-        <line x1="16" y1="1016" x2="344" y2="1016" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="1040" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">GRR</text>
-        <text x="344" y="1040" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">92%</text>
-        <line x1="16" y1="1056" x2="344" y2="1056" stroke="#D9D2C2" stroke-width="1"/>
-        <text x="16" y="1080" text-anchor="start" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#0F1F33">Ending ARR</text>
-        <text x="344" y="1080" text-anchor="end" font-family="JetBrains Mono, ui-monospace, monospace" font-size="14" font-weight="500" fill="#0F1F33">$15.3M</text>
-        <text x="16" y="1100" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">incl. +$1.0M new</text>
-        <g class="journey-only" aria-hidden="true">
-        <text x="16" y="1132" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">± pts = estimated potential impact</text>
-        <text x="16" y="1152" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Ranges are estimates based on records</text>
-        <text x="16" y="1170" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">that fail your rules. They show possible</text>
-        <text x="16" y="1188" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">impact, not a promise about any figure.</text>
-        <text x="16" y="1214" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">Not tracked = no stage or field in the</text>
-        <text x="16" y="1232" text-anchor="start" font-family="Inter, sans-serif" font-size="12" font-weight="500" fill="#4A5768">CRM captures this step.</text>
-        </g>
-        </g>
-        </g>
-        </g>
-        </svg>
+          <p class="reason">Reason: the written rule says every Opportunity deal has an amount. Your CRM still has Opportunity records with that field empty, so the leadership total is incomplete.</p>
+          <div class="seen">
+            <div>
+              <p class="kicker">First seen</p>
+              <p class="metric">Dec 2, 2026</p>
+            </div>
+            <div>
+              <p class="kicker">Last seen</p>
+              <p class="metric">Dec 16, 2026</p>
+            </div>
+          </div>
         </div>
       </div>
+      <p class="example-note">Example portal view for Northwind. Not a real customer.</p>
     </figure>
   </div>
 </section>
 
-<section class="does" id="what">
-  <div class="wrap">
-    <p>Buoy makes sure your CRM data is right, shows whether you can trust it on one simple customer journey view, and helps your leadership team understand what it means.</p>
-  </div>
-</section>
-
-<section class="section debate" id="how-it-works">
+<section class="section" id="problem">
   <div class="wrap">
     <div class="section-head">
-      <h2>Ask three teams, get three numbers.</h2>
-      <p>RevOps brings the numbers, and the meeting turns into a debate about whose number is right. The definitions were never written down, so the CRM drifts.</p>
+      <h2>Different stopwatches.</h2>
+      <p>RevOps brings the numbers, and the meeting turns into a debate about whose number is right. The definitions were never written down, so your CRM drifts. Forecast trust, deal loss, and churn all depend on the same missing process.</p>
     </div>
-    <div class="q-grid">
-      <div class="rule-card">
-        <h4>Can I trust the forecast?</h4>
+    <div class="problem-grid">
+      <article class="card">
+        <h3>Can I trust the forecast?</h3>
         <p>Only if a stage means the same thing to every rep, and a close date reflects a real commitment.</p>
-      </div>
-      <div class="rule-card">
-        <h4>Where do we lose deals?</h4>
+      </article>
+      <article class="card">
+        <h3>Where do we lose deals?</h3>
         <p>Only if stage history and loss reasons are recorded the same way every time.</p>
-      </div>
-      <div class="rule-card">
-        <h4>Why do customers churn?</h4>
-        <p>Only if the CRM agrees with the system finance reports from.</p>
-      </div>
-    </div>
-    <p class="pull-promise">Buoy takes that question out of the conversation.</p>
-  </div>
-</section>
-
-<section class="section why" id="why">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Why Buoy</h2>
-      <p>A buoy marks the safe channel and keeps you off the rocks. Buoy does that for your revenue data: it marks how your process is supposed to run and flags when the CRM drifts.</p>
-      <p class="why-next">From there, the work runs in three steps.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section step" id="get-right">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Step 1: The Audit</h2>
-      <p>First we map your revenue funnel, then we audit your CRM and clean it up, so the revenue engine is built on solid ground.</p>
-    </div>
-    <figure class="cleanup">
-      <div>
-        <p class="cleanup-kicker">CRM properties</p>
-        <ul class="prop-list">
-          <li><span class="prop-name">Deal stage</span><span class="mark mark-fix">Fix</span></li>
-          <li><span class="prop-name">Close date</span><span class="mark mark-fix">Fix</span></li>
-          <li class="is-delete"><span class="prop-name">Next step</span><span class="mark mark-del">Delete</span></li>
-          <li><span class="prop-name">Lead source</span><span class="mark mark-keep">Keep</span></li>
-          <li><span class="prop-name">Amount</span><span class="mark mark-keep">Keep</span></li>
-          <li><span class="prop-name">Loss reason</span><span class="mark mark-fix">Fix</span></li>
-        </ul>
-      </div>
-      <div class="cleanup-arrow" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
-          <path d="M4 14H22M16 8l6 6-6 6" stroke="#0F1F33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-      </div>
-      <div>
-        <p class="cleanup-kicker">Customer journey</p>
-        <div class="journey-shape">
-          <div class="funnel-body">
-            <ol class="funnel-stages">
-              <li>MQL</li>
-              <li>Meeting booked</li>
-              <li>Meeting completed</li>
-              <li>Pipeline</li>
-            </ol>
-            <svg class="funnel-svg" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true">
-              <path d="M2 4 L398 28 L398 72 L2 96 Z" fill="#fff" stroke="#0F1F33" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
-              <line x1="100" y1="10" x2="100" y2="90" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-              <line x1="200" y1="16" x2="200" y2="84" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-              <line x1="300" y1="22" x2="300" y2="78" stroke="#C4BBA8" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-            </svg>
-          </div>
-          <div class="funnel-end">
-            <p class="funnel-won">Closed won</p>
-            <p class="funnel-wheel">
-              <svg viewBox="0 0 84 84" aria-hidden="true">
-                <circle cx="42" cy="42" r="40" fill="none" stroke="#0F1F33" stroke-width="1.25"/>
-                <circle cx="42" cy="42" r="26" fill="none" stroke="#C4BBA8" stroke-width="1.25"/>
-              </svg>
-              <span>Recurring</span>
-            </p>
-          </div>
-        </div>
-      </div>
-    </figure>
-  </div>
-</section>
-
-<section class="section fields step" id="fields">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Step 2: Validation + AI-filled properties</h2>
-      <p>This is the enforcement layer that prevents drift. The HubSpot extension checks fields as reps work, and AI fills properties from transcripts and emails.</p>
-    </div>
-    <figure class="record">
-      <div class="record-card">
-        <p class="cleanup-kicker">HubSpot deal</p>
-        <p class="record-name">Northwind renewal</p>
-        <ul class="check-list">
-          <li><span class="dot dot-g" aria-hidden="true"></span><span class="check-name">Amount</span><span class="check-val">$48,000</span></li>
-          <li><span class="dot dot-r" aria-hidden="true"></span><span class="check-name">Close date</span><span class="check-val is-empty">Empty</span></li>
-          <li><span class="dot dot-y" aria-hidden="true"></span><span class="check-name">Next step</span><span class="check-val">Followed up</span></li>
-          <li><span class="dot dot-r" aria-hidden="true"></span><span class="check-name">Economic buyer</span><span class="check-val is-empty">Empty</span></li>
-          <li><span class="dot dot-g" aria-hidden="true"></span><span class="check-name">Lead source</span><span class="check-val">Website</span></li>
-        </ul>
-      </div>
-      <div class="record-card">
-        <p class="cleanup-kicker">Buoy extension</p>
-        <ul class="ext-list">
-          <li class="ext-r"><span>Close date</span><b>Required</b></li>
-          <li class="ext-y"><span>Next step</span><b>Too vague</b></li>
-          <li class="ext-r"><span>Economic buyer</span><b>Required</b></li>
-          <li class="ext-g"><span>Amount</span><b>Ok</b></li>
-          <li class="ext-g"><span>Lead source</span><b>Ok</b></li>
-        </ul>
-        <div class="ai-block">
-          <p class="cleanup-kicker">AI-filled properties</p>
-          <p class="ai-line"><span class="ai-tag">AI</span><span class="ai-text">Pain: budget tied to the renewal</span></p>
-          <p class="ai-line"><span class="ai-tag">AI</span><span class="ai-text">Buyer: finance lead</span></p>
-          <p class="ai-line"><span class="ai-tag">AI</span><span class="ai-text">Next step: pricing call</span></p>
-        </div>
-      </div>
-    </figure>
-    <p class="pipe-note">Example data. Not a real customer.</p>
-  </div>
-</section>
-
-<section class="section insights step" id="insights">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Step 3: Intelligence</h2>
-      <p>Intelligence is insights on what your data is telling you.</p>
-    </div>
-    <p class="pipe-caption">Pipeline based on your custom exit criteria, evaluated by AI across call transcripts, emails and notes, inside or outside your CRM.</p>
-    <div class="pipe-scroll">
-      <table class="pipe">
-        <thead>
-          <tr class="pipe-title"><th colspan="7" scope="colgroup">Pipeline overview: New business</th></tr>
-          <tr>
-            <th scope="col">Deal Stage</th>
-            <th scope="col" class="num">Weight</th>
-            <th scope="col" class="num">New Business</th>
-            <th scope="col" class="num">ACV</th>
-            <th scope="col" class="num">Avg. Time in Stage</th>
-            <th scope="col" class="num"># of Deals</th>
-            <th scope="col" class="num">Q4 Pipe</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Meeting Booked</th>
-            <td class="num" data-label="Weight">10%</td>
-            <td class="num" data-label="New Business"><span class="drift"><s>$48,000</s> <strong>$84,000</strong></span></td>
-            <td class="num" data-label="ACV">$12,000</td>
-            <td class="num" data-label="Avg. Time in Stage"><span class="drift"><s>5 days</s> <strong>7 days</strong></span></td>
-            <td class="num" data-label="# of Deals"><span class="drift"><s>4</s> <strong>7</strong></span></td>
-            <td class="num" data-label="Q4 Pipe"><span class="drift"><s>$24,000</s> <strong>$36,000</strong></span></td>
-          </tr>
-          <tr>
-            <th scope="row">Initial Discovery</th>
-            <td class="num" data-label="Weight">20%</td>
-            <td class="num" data-label="New Business"><span class="drift"><s>$70,000</s> <strong>$112,000</strong></span></td>
-            <td class="num" data-label="ACV">$14,000</td>
-            <td class="num" data-label="Avg. Time in Stage"><span class="drift"><s>8 days</s> <strong>12 days</strong></span></td>
-            <td class="num" data-label="# of Deals"><span class="drift"><s>5</s> <strong>8</strong></span></td>
-            <td class="num" data-label="Q4 Pipe"><span class="drift"><s>$42,000</s> <strong>$56,000</strong></span></td>
-          </tr>
-          <tr>
-            <th scope="row">Solution Presentation</th>
-            <td class="num" data-label="Weight">30%</td>
-            <td class="num" data-label="New Business">$96,000</td>
-            <td class="num" data-label="ACV">$16,000</td>
-            <td class="num" data-label="Avg. Time in Stage"><span class="drift"><s>11 days</s> <strong>14 days</strong></span></td>
-            <td class="num" data-label="# of Deals">6</td>
-            <td class="num" data-label="Q4 Pipe"><span class="drift"><s>$64,000</s> <strong>$48,000</strong></span></td>
-          </tr>
-          <tr>
-            <th scope="row">Multi-Threaded Validation</th>
-            <td class="num" data-label="Weight">50%</td>
-            <td class="num" data-label="New Business"><span class="drift"><s>$126,000</s> <strong>$72,000</strong></span></td>
-            <td class="num" data-label="ACV">$18,000</td>
-            <td class="num" data-label="Avg. Time in Stage"><span class="drift"><s>16 days</s> <strong>18 days</strong></span></td>
-            <td class="num" data-label="# of Deals"><span class="drift"><s>7</s> <strong>4</strong></span></td>
-            <td class="num" data-label="Q4 Pipe"><span class="drift"><s>$90,000</s> <strong>$36,000</strong></span></td>
-          </tr>
-          <tr>
-            <th scope="row">Commercial Justification</th>
-            <td class="num" data-label="Weight">70%</td>
-            <td class="num" data-label="New Business"><span class="drift"><s>$160,000</s> <strong>$32,000</strong></span></td>
-            <td class="num" data-label="ACV"><span class="drift"><s>$20,000</s> <strong>$16,000</strong></span></td>
-            <td class="num" data-label="Avg. Time in Stage"><span class="drift"><s>21 days</s> <strong>20 days</strong></span></td>
-            <td class="num" data-label="# of Deals"><span class="drift"><s>8</s> <strong>2</strong></span></td>
-            <td class="num" data-label="Q4 Pipe"><span class="drift"><s>$120,000</s> <strong>$16,000</strong></span></td>
-          </tr>
-          <tr>
-            <th scope="row">Contract Execution</th>
-            <td class="num" data-label="Weight">90%</td>
-            <td class="num" data-label="New Business"><span class="drift"><s>$140,000</s> <strong>$14,000</strong></span></td>
-            <td class="num" data-label="ACV">$14,000</td>
-            <td class="num" data-label="Avg. Time in Stage"><span class="drift"><s>14 days</s> <strong>9 days</strong></span></td>
-            <td class="num" data-label="# of Deals"><span class="drift"><s>10</s> <strong>1</strong></span></td>
-            <td class="num" data-label="Q4 Pipe"><span class="drift"><s>$126,000</s> <strong>$14,000</strong></span></td>
-          </tr>
-          <tr class="pipe-sum">
-            <th scope="row">Total pipeline</th>
-            <td class="num"></td>
-            <td class="num" data-label="New Business"><span class="drift"><s>$640,000</s> <strong>$410,000</strong></span></td>
-            <td class="num"></td>
-            <td class="num"></td>
-            <td class="num" data-label="# of Deals"><span class="drift"><s>40</s> <strong>28</strong></span></td>
-            <td class="num"></td>
-          </tr>
-          <tr class="pipe-sum">
-            <th scope="row">Weighted pipeline</th>
-            <td class="num"></td>
-            <td class="num" data-label="New Business"><span class="drift"><s>$348,600</s> <strong>$130,600</strong></span></td>
-            <td class="num"></td>
-            <td class="num"></td>
-            <td class="num"></td>
-            <td class="num"></td>
-          </tr>
-          <tr class="pipe-sum">
-            <th scope="row">Pipeline coverage</th>
-            <td class="num"></td>
-            <td class="num" data-label="New Business"><span class="drift"><s>2.2×</s> <strong>1.4×</strong></span></td>
-            <td class="num"></td>
-            <td class="num"></td>
-            <td class="num"></td>
-            <td class="num"></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="pipe-note">Example data. Not a real customer.</p>
-    <div class="insight-grid">
-      <article class="insight-card">
-        <h3>Generic AI</h3>
-        <div class="insight-prose">
-          <p>Only 18% of deals progressed past Initial Discovery, so focus on earlier stages.</p>
-          <p>Later stages convert well, and the largest time gap is 6 days.</p>
-          <p>Consider improving follow-up across the pipeline.</p>
-        </div>
       </article>
-      <article class="insight-card">
-        <h3>Buoy</h3>
-        <div class="insight-prose">
-          <p>On the Northwind new-business deal, pricing was never agreed and the economic buyer never joined a call.</p>
-          <p>Ask the AE to get the economic buyer on a pricing call before sending a quote.</p>
-          <p>The Acme Corp deal has the same gap, so have the sales manager hold both quotes until that call happens.</p>
-        </div>
+      <article class="card">
+        <h3>Why do customers churn?</h3>
+        <p>Only if your CRM agrees with the system finance reports from.</p>
       </article>
     </div>
-    <p class="insight-note">Example data. Not a real customer.</p>
+  </div>
+</section>
+
+<section class="section" id="pillars">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What Buoy delivers today</h2>
+      <p>Audit and Validation are live. Everything after that is labeled as roadmap or vision.</p>
+    </div>
+    <div class="pillar-grid">
+      <article class="card">
+        <h3>Your process, written down once.</h3>
+        <p>Sales, Marketing, CS, and Finance stop running on separate stopwatches. Buoy works with you to capture what stages, close dates, handoffs, and customer-journey metrics are supposed to mean&mdash;and ties those rules directly to your CRM setup.</p>
+      </article>
+      <article class="card">
+        <h3>Drift caught in the record, not next quarter.</h3>
+        <p>Filled fields are not the same as true ones. Validation checks CRM records and setup against your rules every day and surfaces gaps right where reps and RevOps work, with the exact rule and reason behind every flag.</p>
+      </article>
+      <article class="card">
+        <h3>A judged context layer built for what comes next.</h3>
+        <p>AI agents and automation are only as safe as the rules underneath them. Because Buoy tracks your process definitions, field-truth history, and setup changes over time, it gives both your team and your AI tools a trusted map of what is right&mdash;and lays the groundwork for safe, governed CRM changes ahead.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how-it-works">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How Buoy works</h2>
+      <p>Two live steps. Start with the Audit, then keep the rules holding with Validation.</p>
+    </div>
+    <div class="step-grid">
+      <article class="card">
+        <p class="step-label"><span class="kicker-live">Live</span></p>
+        <h3>Audit</h3>
+        <p class="term">One-time setup and cleanup. Documents how your GTM process is supposed to work, dispositions fields and rules, and finds where your CRM drifted.</p>
+      </article>
+      <article class="card">
+        <p class="step-label"><span class="kicker-live">Live</span></p>
+        <h3>Validation</h3>
+        <p>Live subscription. Keeps definitions holding in your CRM extension and portal. Flags drift in the record today, not in next quarter&rsquo;s leadership deck. Subscribe to keep it right. Same login, more features.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="product">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The same Ledger your team works in</h2>
+      <p>Gaps, customer journey stages, and rules sit together, with the finding, the rule, and the reason on the same page.</p>
+    </div>
+    <div class="product-split">
+      <div class="ledger">
+        <div class="ledger-bar">
+          <span>Customer journey</span>
+          <strong>Northwind</strong>
+        </div>
+        <div class="ledger-body">
+          <div class="journey-well">
+            <div class="stage-card">
+              <div class="stage-top">
+                <p class="stage-name">Marketing Qualified Lead <span>Contacts</span></p>
+                <p class="stage-count num">12</p>
+              </div>
+              <p class="stage-meta">Date field: Entered MQL date &middot; records need a fix</p>
+            </div>
+            <div class="stage-card is-drift">
+              <div class="stage-top">
+                <p class="stage-name">Appointment scheduled <span>Deals</span></p>
+                <p class="stage-count num">3</p>
+              </div>
+              <p class="stage-meta">Date field: Entered appointment scheduled date &middot; records need a fix</p>
+            </div>
+            <div class="stage-card is-drift">
+              <div class="stage-top">
+                <p class="stage-name">Renewal <span>Deals</span></p>
+                <p class="stage-count num">5</p>
+              </div>
+              <p class="stage-meta">Date field: Renewal date &middot; records need a fix</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <div class="table-head">
+          <h3>Active rules</h3>
+          <p>What Buoy checks in Northwind&rsquo;s CRM.</p>
+        </div>
+        <table class="rules-table">
+          <thead>
+            <tr>
+              <th scope="col">Rule</th>
+              <th scope="col">On/Off</th>
+              <th scope="col">Need a fix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Deal amount is filled in</td>
+              <td><span class="pill pill-ok">On</span></td>
+              <td class="need">143 records</td>
+            </tr>
+            <tr>
+              <td>Entered MQL date is filled in</td>
+              <td><span class="pill pill-ok">On</span></td>
+              <td class="need">12 records</td>
+            </tr>
+            <tr>
+              <td>Appointment scheduled date is filled in</td>
+              <td><span class="pill pill-ok">On</span></td>
+              <td class="need">3 records</td>
+            </tr>
+            <tr>
+              <td>Renewal date is filled in</td>
+              <td><span class="pill pill-ok">On</span></td>
+              <td class="need">5 records</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <p class="example-note">Example portal view for Northwind. Not a real customer.</p>
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Context without judgment just scales the mess.</h2>
+      <p>Every CRM vendor now promises a &ldquo;context layer&rdquo; and AI agents that update records on their own. Reading what is in your CRM is easy. Knowing whether what is in your CRM actually matches your process&mdash;and what will break if you change it&mdash;is the hard part.</p>
+    </div>
+    <div class="contrast-grid">
+      <article class="card contrast-col">
+        <h3>Raw CRM &amp; native AI</h3>
+        <p>Reads whatever is in the fields, even when definitions drifted months ago.</p>
+      </article>
+      <article class="card contrast-col">
+        <h3>Bulk hygiene tools</h3>
+        <p>Fix formatting and duplicates without knowing your GTM rules or pipeline logic.</p>
+      </article>
+      <article class="card contrast-col is-buoy">
+        <h3>Buoy judged context</h3>
+        <p>Pairs your written process rules with live drift history in your CRM&mdash;so every flag has a reason, every change has a trail, and nothing is left to guesswork.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="roadmap">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Where we&rsquo;re headed</h2>
+      <p>Audit and Validation are live today. Dependency Impact, Sonar, and governed CRM changes are labeled Next or Vision. Buoy does not write into your CRM on its own today.</p>
+    </div>
+    <div class="road-grid">
+      <article class="card road-card">
+        <p class="when"><span class="kicker-live">Live</span></p>
+        <h3>Audit &amp; Validation</h3>
+        <p>One-time setup and cleanup, then a subscription that keeps definitions holding. Subscribe to keep it right. Same login, more features.</p>
+      </article>
+      <article class="card road-card">
+        <p class="when"><span class="kicker-next">Next</span></p>
+        <h3>Dependency Impact &amp; Sonar</h3>
+        <p>Roadmap. Maps what uses each property, stage, and workflow, then turns setup changes into proactive impact notes. Not live today.</p>
+      </article>
+      <article class="card road-card">
+        <p class="when"><span class="kicker-vision">Vision</span></p>
+        <h3>Governed Data &amp; CRM Changes</h3>
+        <p>Vision. Autonomous Data Fixing and Autonomous CRM Building, with previews, human approval, and undo. Writes stay locked until that judged layer is in place.</p>
+      </article>
+    </div>
+    <p class="north-star"><strong>North Star:</strong> your CRM &amp; data architect&mdash;an all-in-one system that documents your rules, catches drift, shows what a change will break, and, on the roadmap, earns the right to fix data and evolve your CRM safely.</p>
   </div>
 </section>
 
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="section-head">
-      <h2>How to get started</h2>
-      <p>Start with the Audit.</p>
+      <h2>Start today</h2>
+      <p>Audit first. Then Validation, if you want the rules to keep holding.</p>
     </div>
-    <div class="pricing-grid">
-      <article class="tier is-start">
-        <p class="tier-flag">Start here!</p>
+    <div class="start-grid">
+      <article class="card start-card">
+        <p class="step-label"><span class="kicker-live">Live</span></p>
         <h3>Audit</h3>
-        <p class="tier-term">One-time</p>
-        <p class="blurb">Every engagement begins with an Audit, so we understand how your business actually runs and what your numbers mean.</p>
-        <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
+        <p class="term">One-time setup and cleanup</p>
+        <p>Every engagement begins with an Audit, so the leadership team agrees on how the business runs and what the numbers mean.</p>
+        <p class="start-cta"><button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button></p>
       </article>
-      <article class="tier">
-        <h3>Validation + AI fields</h3>
-        <p class="tier-term">Subscription</p>
-        <p class="blurb">From the Audit, this keeps records in line as reps work: rules in the HubSpot extension, and AI-filled properties.</p>
-        <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
-      </article>
-      <article class="tier">
-        <h3>Intelligence</h3>
-        <p class="tier-term">Subscription</p>
-        <p class="blurb">From there, Intelligence reads the data against your process and delivers CRO-level insights and actions before you ask.</p>
-        <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
+      <article class="card start-card">
+        <p class="step-label"><span class="kicker-live">Live</span></p>
+        <h3>Validation</h3>
+        <p class="term">Subscription</p>
+        <p>Subscribe to keep it right. Same login, more features. Validation keeps CRM records and setup in line with the rules from the Audit.</p>
+        <p class="start-cta"><button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button></p>
       </article>
     </div>
   </div>
@@ -1154,8 +638,8 @@ footer .fnav a:hover{color:var(--ink);}
 
 <section class="final-cta" id="contact">
   <div class="wrap">
-    <h2>Do you trust the numbers your team brings you?</h2>
-    <p class="cta-sub">Every engagement is scoped to your CRM and your process.</p>
+    <h2>Do you trust your CRM data to make GTM decisions?</h2>
+    <p class="cta-sub">Every engagement is scoped to your CRM portal and your process.</p>
     <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
   </div>
 </section>
@@ -1171,7 +655,7 @@ footer .fnav a:hover{color:var(--ink);}
     </div>
     <div class="fnav">
       <a href="#how-it-works">How it works</a>
-      <a href="#pricing">Plans</a>
+      <a href="#roadmap">Where we&rsquo;re headed</a>
       <a href="/blog/">Blog</a>
       <a href="https://admin.buildwithbuoy.com/admin/login">Log in</a>
       <button class="fnav-chat" type="button" onclick="openAuditModal(event)">Let's chat</button>
@@ -1231,83 +715,6 @@ footer .fnav a:hover{color:var(--ink);}
       }
     });
   }
-  var journeyCard = document.getElementById('journey-card');
-  var journeyWithout = document.getElementById('journey-without');
-  var journeyWith = document.getElementById('journey-with');
-  var journeyCaption = document.getElementById('journey-caption');
-  var journeyFrame = document.getElementById('journey-frame');
-  var journeyChosen = false;
-  var journeyAriaWithout = "Revenue journey, last 12 months. MQL 1,000. Meeting booked 680, 68 percent, about 3 days. Meeting completed 456, 67 percent, about 5 days. Pipeline 255, 56 percent, about 2 days. Closed won 59, ACV 18 thousand dollars, new ARR plus 1.0 million, 23 percent, about 32 days. Starting ARR 14.0 million. Upgrades plus 1.4 million. Downgrades minus 0.4 million. Churn minus 0.7 million. Net revenue retention 102 percent. Gross revenue retention 92 percent. Ending ARR 15.3 million, including plus 1.0 million new ARR.";
-  var journeyAriaWith = journeyAriaWithout.replace(
-    "Closed won 59, ACV 18 thousand dollars, new ARR plus 1.0 million, 23 percent, about 32 days. ",
-    "Closed won 59, ACV 18 thousand dollars, new ARR plus 1.0 million, 23 percent, about 32 days. Estimated potential impact: 12 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 18% to 28%. This range estimates how much data errors could move the rate. Onboarding is not tracked. "
-  ).replace(
-    "Meeting booked 680, 68 percent, about 3 days. ",
-    "Meeting booked 680, 68 percent, about 3 days. Estimated potential impact: 30 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 65% to 71%. This range estimates how much data errors could move the rate. "
-  ).replace(
-    "Pipeline 255, 56 percent, about 2 days. ",
-    "Pipeline 255, 56 percent, about 2 days. Estimated potential impact: 18 records fail your rules for this step. If they're counted wrongly, this rate could be anywhere from 52% to 60%. This range estimates how much data errors could move the rate. "
-  ) + " Upgrades include an expansion stage that is not tracked. Three rules flag 60 records. Two steps are not tracked. Plus or minus points means estimated potential impact. Ranges are estimates based on records that fail your rules. They show possible impact, not a promise about any figure. Not tracked means no stage or field in the CRM captures this step.";
-  function journeySvg(){
-    return window.matchMedia('(max-width: 720px)').matches
-      ? document.querySelector('.journey-mobile')
-      : document.querySelector('.journey-desktop');
-  }
-  function cropJourney(){
-    if (!journeyFrame || !journeyCard) return;
-    var svg = journeySvg();
-    var width = svg.getBoundingClientRect().width;
-    var vb = svg.viewBox.baseVal;
-    if (!width || !vb.width) return;
-    var scale = width / vb.width;
-    var showGaps = journeyCard.classList.contains('is-with');
-    var max = 0;
-    svg.querySelectorAll('text, circle, path, line, rect').forEach(function(el){
-      if (!showGaps && el.closest('.journey-only, .journey-gap')) return;
-      var b = el.getBoundingClientRect();
-      if (b.bottom > max) max = b.bottom;
-    });
-    var top = svg.getBoundingClientRect().top;
-    journeyFrame.style.height = Math.ceil(max - top + 18 * scale) + 'px';
-  }
-  function setJourney(mode){
-    var on = mode === 'with';
-    journeyCard.classList.toggle('is-with', on);
-    journeyWithout.setAttribute('aria-pressed', on ? 'false' : 'true');
-    journeyWith.setAttribute('aria-pressed', on ? 'true' : 'false');
-    journeyCaption.textContent = on ? 'What Buoy finds underneath.' : 'What the dashboard shows.';
-    var label = on ? journeyAriaWith : journeyAriaWithout;
-    document.querySelectorAll('.journey').forEach(function(svg){
-      svg.setAttribute('aria-label', label);
-    });
-    journeyCard.querySelectorAll('.journey-only, .journey-gap').forEach(function(el){
-      if (on) el.removeAttribute('aria-hidden');
-      else el.setAttribute('aria-hidden', 'true');
-    });
-    cropJourney();
-  }
-  if (journeyCard && journeyWithout && journeyWith){
-    journeyWithout.addEventListener('click', function(){ journeyChosen = true; setJourney('without'); });
-    journeyWith.addEventListener('click', function(){ journeyChosen = true; setJourney('with'); });
-    var journeyToggle = document.querySelector('.journey-toggle');
-    journeyToggle.addEventListener('keydown', function(e){
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      e.preventDefault();
-      journeyChosen = true;
-      var next = e.key === 'ArrowRight' ? journeyWith : journeyWithout;
-      next.focus();
-      setJourney(next === journeyWith ? 'with' : 'without');
-    });
-    setJourney('without');
-    var journeyReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (!journeyReduced){
-      setTimeout(function(){
-        if (!journeyChosen) setJourney('with');
-      }, 2500);
-    }
-    window.addEventListener('resize', cropJourney);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(cropJourney);
-  }
   var siteNav = document.getElementById('site-nav');
   if (siteNav){
     siteNav.addEventListener('click', function(e){
@@ -1327,7 +734,7 @@ footer .fnav a:hover{color:var(--ink);}
   }
 </script>
 
-<!-- HubSpot tracking code -->
+<!-- Site analytics tracking code -->
 <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/247350596.js"></script>
 
 </body>
