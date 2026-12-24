@@ -73,7 +73,7 @@ header{
   background:var(--paper);
   box-shadow:0 1px 0 var(--line);
 }
-#top, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
+#top, #watch, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
   scroll-margin-top:88px;
 }
 nav.wrap{
@@ -142,6 +142,24 @@ nav.wrap{
 }
 .hero .position strong{font-weight:600;}
 .hero .ctas{display:flex; gap:16px; flex-wrap:wrap; align-items:center;}
+
+.watch{padding:8px 0 72px;}
+.watch-card{
+  background:var(--cream); border-radius:12px; box-shadow:var(--ring); overflow:hidden;
+}
+.watch-bar{
+  display:flex; flex-direction:column; align-items:flex-start; gap:4px;
+  padding:12px 16px; background:var(--well);
+}
+.watch-kicker{
+  margin:0; font-size:12px; font-weight:600; letter-spacing:0.08em;
+  text-transform:uppercase; color:var(--navy); font-variant-numeric:tabular-nums;
+}
+.watch-sub{margin:0; font-size:13px; color:var(--slate); line-height:1.45;}
+.watch-frame{position:relative; aspect-ratio:16 / 9; background:var(--navy);}
+.watch-frame video{
+  display:block; width:100%; height:100%; object-fit:contain; background:var(--navy);
+}
 
 .ledger{
   background:var(--cream);
@@ -255,6 +273,12 @@ nav.wrap{
 
 .road-card .when{margin:0 0 10px;}
 .road-card h3{margin-bottom:8px;}
+.road-label{
+  margin:0 0 12px; font-size:12px; font-weight:600; letter-spacing:0.08em;
+  text-transform:uppercase; color:var(--slate);
+}
+.road-live{margin:0 0 28px;}
+.road-vision .road-grid{grid-template-columns:1fr;}
 .north-star{
   margin:20px 0 0; padding:16px 18px; background:var(--well); border-radius:12px;
   font-size:14px; color:var(--navy); line-height:1.5;
@@ -264,6 +288,28 @@ nav.wrap{
 .start-card{display:flex; flex-direction:column; height:100%;}
 .start-card .term{margin:0 0 8px; font-size:13px; color:var(--slate);}
 .start-card .start-cta{margin-top:auto; padding-top:16px;}
+.price-amount{
+  margin:4px 0 0; font-size:32px; font-weight:600; letter-spacing:-0.03em;
+  line-height:1.1; font-variant-numeric:tabular-nums;
+}
+.price-amount span{font-size:16px; font-weight:500; letter-spacing:0;}
+.price-cycle{margin:6px 0 0; font-size:14px; color:var(--slate); line-height:1.45;}
+.price-cycle .pill{margin-left:6px; vertical-align:middle;}
+.price-list{margin:16px 0 0; padding:0; list-style:none;}
+.price-list li{
+  padding:9px 0; font-size:14px; color:var(--slate); line-height:1.45;
+  box-shadow:0 1px 0 var(--line);
+}
+.price-list li:last-child{box-shadow:none;}
+.price-note{margin:12px 0 0; font-size:13px; color:var(--navy); line-height:1.45;}
+.advisory-strip{
+  display:flex; align-items:center; justify-content:space-between; gap:16px 24px;
+  margin:16px 0 0; padding:16px 18px; background:var(--cream); border-radius:12px;
+  box-shadow:var(--ring);
+}
+.advisory-strip p{margin:0; font-size:14px; color:var(--slate); line-height:1.5; max-width:68ch;}
+.advisory-strip strong{color:var(--navy); font-weight:600;}
+.advisory-strip .quiet-link{flex:none;}
 
 .final-cta{padding:88px 0; text-align:center;}
 .final-cta h2{font-size:36px; line-height:1.12; max-width:16em; margin:0 auto 12px;}
@@ -315,6 +361,7 @@ footer .fnav a, .fnav-chat{
     grid-template-columns:1fr;
   }
   .hero h1{font-size:40px;}
+  .advisory-strip{flex-direction:column; align-items:flex-start;}
 }
 @media (max-width: 720px){
   .wrap{padding:0 20px;}
@@ -329,12 +376,14 @@ footer .fnav a, .fnav-chat{
   footer .fnav a, .fnav-chat{white-space:nowrap; min-height:44px; display:inline-flex; align-items:center; padding:0 10px;}
   .hero{padding:40px 0 32px;}
   .hero h1{font-size:32px;}
+  .watch{padding:0 0 48px;}
   .section{padding:56px 0;}
   .section-head h2, .final-cta h2{font-size:28px;}
   .final-cta{padding:64px 0;}
   .seen{grid-template-columns:1fr;}
   .rule-row{flex-direction:column;}
-  #top, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
+  .price-amount{font-size:28px;}
+  #top, #watch, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
     scroll-margin-top:76px;
   }
   .hs-modal{max-height:92vh; padding:28px 20px 24px;}
@@ -371,8 +420,8 @@ footer .fnav a, .fnav-chat{
       <p class="lede">Every team walks into the leadership meeting with a different number. Buoy documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today&mdash;so you argue less about who is right and decide faster on process, people, and strategy.</p>
       <p class="position">Today, Buoy is the <strong>judged context layer for your CRM</strong>. The North Star is your <strong>CRM &amp; data architect</strong>.</p>
       <div class="ctas">
-        <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
-        <a class="quiet-link" href="#how-it-works">See how it works <span class="chev" aria-hidden="true">&rarr;</span></a>
+        <a class="btn btn-primary" href="#contact">Start your free audit</a>
+        <a class="quiet-link" href="#watch">See how it works <span class="chev" aria-hidden="true">&rarr;</span></a>
       </div>
     </div>
     <figure class="hero-visual" style="margin:0;">
@@ -414,6 +463,22 @@ footer .fnav a, .fnav-chat{
   </div>
 </section>
 
+<section class="watch" id="watch">
+  <div class="wrap">
+    <div class="watch-card">
+      <div class="watch-bar">
+        <p class="watch-kicker">Inside Buoy · 1:44</p>
+        <p class="watch-sub">See how Buoy maps your CRM, turns findings into live rules automatically, traces dependency impact, and monitors drift.</p>
+      </div>
+      <div class="watch-frame">
+        <video controls preload="metadata" playsinline poster="assets/inside-buoy-poster.png">
+          <source src="assets/inside-buoy-explainer.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="problem">
   <div class="wrap">
     <div class="section-head">
@@ -441,7 +506,7 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>What Buoy delivers today</h2>
-      <p>Audit and Validation are live. Everything after that is labeled as roadmap or vision.</p>
+      <p>Audit, Validation, Dependency Impact, Safe Change Guard, Sonar, and Read-Only MCP are live. Governed CRM writes stay in vision.</p>
     </div>
     <div class="pillar-grid">
       <article class="card">
@@ -464,7 +529,7 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>How Buoy works</h2>
-      <p>Two live steps. Start with the Audit, then keep the rules holding with Validation.</p>
+      <p>Start with the Audit. Buoy turns what it finds into live rules automatically, then Validation keeps those rules holding in the portal and browser extension.</p>
     </div>
     <div class="step-grid">
       <article class="card">
@@ -475,7 +540,7 @@ footer .fnav a, .fnav-chat{
       <article class="card">
         <p class="step-label"><span class="kicker-live">Live</span></p>
         <h3>Validation</h3>
-        <p>Live subscription. Keeps definitions holding in your CRM extension and portal. Flags drift in the record today, not in next quarter&rsquo;s leadership deck. Subscribe to keep it right. Same login, more features.</p>
+        <p>Live subscription. Keeps definitions holding in the portal and browser extension. Buoy turns what it finds into live rules automatically. Flags drift in the record today, not in next quarter&rsquo;s leadership deck. Subscribe to keep it right. Same login, more features.</p>
       </article>
     </div>
   </div>
@@ -485,7 +550,7 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>The same Ledger your team works in</h2>
-      <p>Gaps, customer journey stages, and rules sit together, with the finding, the rule, and the reason on the same page.</p>
+      <p>Gaps, customer journey stages, and rules sit together, with the finding, the rule, and the reason on the same page. Dependency Impact, Safe Change Guard, Sonar, and Read-Only MCP are live alongside Audit and Validation.</p>
     </div>
     <div class="product-split">
       <div class="ledger">
@@ -588,26 +653,54 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>Where we&rsquo;re headed</h2>
-      <p>Audit and Validation are live today. Dependency Impact, Sonar, and governed CRM changes are labeled Next or Vision. Buoy does not write into your CRM on its own today.</p>
+      <p>Audit, Validation, Dependency Impact, Safe Change Guard, Sonar, and Read-Only MCP are live today. Governed Data &amp; CRM Changes stay in Vision. Buoy does not write into your CRM on its own.</p>
     </div>
-    <div class="road-grid">
-      <article class="card road-card">
-        <p class="when"><span class="kicker-live">Live</span></p>
-        <h3>Audit &amp; Validation</h3>
-        <p>One-time setup and cleanup, then a subscription that keeps definitions holding. Subscribe to keep it right. Same login, more features.</p>
-      </article>
-      <article class="card road-card">
-        <p class="when"><span class="kicker-next">Next</span></p>
-        <h3>Dependency Impact &amp; Sonar</h3>
-        <p>Roadmap. Maps what uses each property, stage, and workflow, then turns setup changes into proactive impact notes. Not live today.</p>
-      </article>
-      <article class="card road-card">
-        <p class="when"><span class="kicker-vision">Vision</span></p>
-        <h3>Governed Data &amp; CRM Changes</h3>
-        <p>Vision. Autonomous Data Fixing and Autonomous CRM Building, with previews, human approval, and undo. Writes stay locked until that judged layer is in place.</p>
-      </article>
+    <div class="road-live">
+      <p class="road-label">Live</p>
+      <div class="road-grid">
+        <article class="card road-card">
+          <p class="when"><span class="kicker-live">Live</span></p>
+          <h3>Audit</h3>
+          <p>Free deep CRM audit. Documents how your GTM process is supposed to work and finds where your CRM drifted.</p>
+        </article>
+        <article class="card road-card">
+          <p class="when"><span class="kicker-live">Live</span></p>
+          <h3>Validation</h3>
+          <p>Keeps definitions holding in the portal and browser extension. Buoy turns what it finds into live rules automatically. Subscribe to keep it right. Same login, more features.</p>
+        </article>
+        <article class="card road-card">
+          <p class="when"><span class="kicker-live">Live</span></p>
+          <h3>Dependency Impact</h3>
+          <p>Maps what uses each property, stage, and workflow, then shows what a setup change will affect.</p>
+        </article>
+        <article class="card road-card">
+          <p class="when"><span class="kicker-live">Live</span></p>
+          <h3>Safe Change Guard</h3>
+          <p>Checks a proposed setup change against live rules and dependency impact before it lands.</p>
+        </article>
+        <article class="card road-card">
+          <p class="when"><span class="kicker-live">Live</span></p>
+          <h3>Sonar</h3>
+          <p>Watches your CRM for drift over time and flags when definitions slip.</p>
+        </article>
+        <article class="card road-card">
+          <p class="when"><span class="kicker-live">Live</span></p>
+          <h3>Read-Only MCP</h3>
+          <p>Gives your AI tools a read-only view of your CRM rules, findings, and drift.</p>
+        </article>
+      </div>
     </div>
-    <p class="north-star"><strong>North Star:</strong> your CRM &amp; data architect&mdash;an all-in-one system that documents your rules, catches drift, shows what a change will break, and, on the roadmap, earns the right to fix data and evolve your CRM safely.</p>
+    <div class="road-vision">
+      <p class="road-label">Vision</p>
+      <div class="road-grid">
+        <article class="card road-card">
+          <p class="when"><span class="kicker-vision">Vision</span></p>
+          <h3>Governed Data &amp; CRM Changes</h3>
+          <p>Autonomous data fixing and CRM building, with previews, human approval, and undo. Writes stay locked until that judged layer is in place.</p>
+        </article>
+      </div>
+    </div>
+    <p class="north-star"><strong>North Star:</strong> your CRM &amp; data architect&mdash;an all-in-one system that documents your rules, catches drift, shows what a change will break, and, in vision, earns the right to fix data and evolve your CRM safely.</p>
   </div>
 </section>
 
@@ -615,32 +708,50 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>Start today</h2>
-      <p>Audit first. Then Validation, if you want the rules to keep holding.</p>
+      <p>Begin with a free deep CRM audit. Subscribe when you want Buoy to keep the rules holding.</p>
     </div>
     <div class="start-grid">
       <article class="card start-card">
         <p class="step-label"><span class="kicker-live">Live</span></p>
-        <h3>Audit</h3>
-        <p class="term">One-time setup and cleanup</p>
-        <p>Every engagement begins with an Audit, so the leadership team agrees on how the business runs and what the numbers mean.</p>
-        <p class="start-cta"><button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button></p>
+        <h3>Free Deep CRM Audit</h3>
+        <p class="price-amount">$0</p>
+        <p class="term">1 full deep CRM audit per company portal</p>
+        <ul class="price-list">
+          <li>Read-only connection to your CRM</li>
+          <li>Full Revenue Bowtie and field/pipeline drift map</li>
+          <li>Plain-English diagnostic report you keep</li>
+        </ul>
+        <p class="start-cta"><a class="btn btn-primary" href="#contact">Start your free audit</a></p>
       </article>
       <article class="card start-card">
         <p class="step-label"><span class="kicker-live">Live</span></p>
-        <h3>Validation</h3>
-        <p class="term">Subscription</p>
-        <p>Subscribe to keep it right. Same login, more features. Validation keeps CRM records and setup in line with the rules from the Audit.</p>
-        <p class="start-cta"><button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button></p>
+        <h3>All of Buoy</h3>
+        <p class="price-amount">$499<span>/month</span></p>
+        <p class="price-cycle">or $4,990/year <span class="pill pill-ok">2 months free</span></p>
+        <p class="term">Flat per CRM · Unlimited seats for every human and AI agent</p>
+        <ul class="price-list">
+          <li>Continuous Validation in the portal and browser extension, with live rules turned on automatically and zero setup</li>
+          <li>Dependency Impact for setup changes</li>
+          <li>Safe Change Guard before a change lands</li>
+          <li>Sonar drift monitoring</li>
+          <li>Read-Only MCP for your AI tools</li>
+        </ul>
+        <p class="price-note">Subscribe to keep it right. Same login, more features.</p>
+        <p class="start-cta"><a class="btn btn-primary" href="#contact">Start your free audit</a></p>
       </article>
+    </div>
+    <div class="advisory-strip">
+      <p><strong>Need hands-on help after your audit?</strong> Optional consulting and fractional RevOps advisory is always available once you&rsquo;re a Buoy customer&mdash;scoped to what your audit uncovers, never required to run Buoy.</p>
+      <a class="quiet-link" href="#contact">Ask about advisory <span class="chev" aria-hidden="true">&rarr;</span></a>
     </div>
   </div>
 </section>
 
 <section class="final-cta" id="contact">
   <div class="wrap">
-    <h2>Do you trust your CRM data to make GTM decisions?</h2>
-    <p class="cta-sub">Every engagement is scoped to your CRM portal and your process.</p>
-    <button class="btn btn-primary" onclick="openAuditModal(event)">Let's chat</button>
+    <h2>Start your free audit</h2>
+    <p class="cta-sub">Tell us about your CRM and we will follow up to start a read-only deep audit of one company portal.</p>
+    <button class="btn btn-primary" onclick="openAuditModal(event)">Start your free audit</button>
   </div>
 </section>
 
