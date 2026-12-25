@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Buoy — Do you trust your CRM data to make GTM decisions?</title>
-<meta name="description" content="Buoy is the judged context layer for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today." />
+<meta name="description" content="Buoy is the judged context layer and CRM and data architect for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, flags drift, and builds governed changes with previews, human approval, and full undo." />
 <meta property="og:title" content="Buoy — Do you trust your CRM data to make GTM decisions?" />
-<meta property="og:description" content="Buoy is the judged context layer for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today." />
+<meta property="og:description" content="Buoy is the judged context layer and CRM and data architect for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, flags drift, and builds governed changes with previews, human approval, and full undo." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://buildwithbuoy.com/" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Buoy — Do you trust your CRM data to make GTM decisions?" />
-<meta name="twitter:description" content="Buoy is the judged context layer for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today." />
+<meta name="twitter:description" content="Buoy is the judged context layer and CRM and data architect for your CRM. It documents how your GTM process is supposed to work, checks your CRM against those rules, flags drift, and builds governed changes with previews, human approval, and full undo." />
 <meta property="og:image" content="https://buildwithbuoy.com/assets/og-image.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -73,7 +73,7 @@ header{
   background:var(--paper);
   box-shadow:0 1px 0 var(--line);
 }
-#top, #watch, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
+#top, #watch, #problem, #how-it-works, #pillars, #product, #story, #platform, #pricing, #contact{
   scroll-margin-top:88px;
 }
 nav.wrap{
@@ -214,19 +214,10 @@ nav.wrap{
 .section-head{max-width:40em; margin-bottom:36px;}
 .section-head h2{font-size:32px; line-height:1.15; letter-spacing:-0.03em;}
 .section-head p{color:var(--slate); font-size:16px; margin:12px 0 0; line-height:1.55;}
-.kicker-live, .kicker-next, .kicker-vision{
-  display:inline-flex; align-items:center;
-  min-height:22px; padding:2px 8px; border-radius:999px;
-  font-size:11px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase;
-}
-.kicker-live{color:var(--ok); background:var(--ok-bg);}
-.kicker-next{color:var(--mid); background:var(--mid-bg);}
-.kicker-vision{color:var(--slate); background:var(--well);}
-
-.problem-grid, .pillar-grid, .step-grid, .contrast-grid, .road-grid{
+.problem-grid, .pillar-grid, .step-grid, .contrast-grid, .platform-grid{
   display:grid; gap:16px;
 }
-.problem-grid, .pillar-grid, .contrast-grid, .road-grid{grid-template-columns:repeat(3, 1fr);}
+.problem-grid, .pillar-grid, .contrast-grid, .platform-grid{grid-template-columns:repeat(3, 1fr);}
 .step-grid{grid-template-columns:1fr 1fr;}
 .card{
   background:var(--cream); border-radius:12px; box-shadow:var(--ring);
@@ -271,14 +262,10 @@ nav.wrap{
 .contrast-col.is-buoy h3, .contrast-col.is-buoy p{color:var(--cream);}
 .contrast-col.is-buoy p{color:rgba(251,248,241,0.82);}
 
-.road-card .when{margin:0 0 10px;}
-.road-card h3{margin-bottom:8px;}
-.road-label{
-  margin:0 0 12px; font-size:12px; font-weight:600; letter-spacing:0.08em;
-  text-transform:uppercase; color:var(--slate);
+.platform-card h3{margin-bottom:8px;}
+@media (min-width: 981px){
+  .platform-grid .platform-card:last-child{grid-column:1 / -1;}
 }
-.road-live{margin:0 0 28px;}
-.road-vision .road-grid{grid-template-columns:1fr;}
 .north-star{
   margin:20px 0 0; padding:16px 18px; background:var(--well); border-radius:12px;
   font-size:14px; color:var(--navy); line-height:1.5;
@@ -357,7 +344,7 @@ footer .fnav a, .fnav-chat{
 }
 
 @media (max-width: 980px){
-  .hero .wrap, .product-split, .problem-grid, .pillar-grid, .contrast-grid, .road-grid, .step-grid, .start-grid{
+  .hero .wrap, .product-split, .problem-grid, .pillar-grid, .contrast-grid, .platform-grid, .step-grid, .start-grid{
     grid-template-columns:1fr;
   }
   .hero h1{font-size:40px;}
@@ -383,7 +370,7 @@ footer .fnav a, .fnav-chat{
   .seen{grid-template-columns:1fr;}
   .rule-row{flex-direction:column;}
   .price-amount{font-size:28px;}
-  #top, #watch, #problem, #how-it-works, #pillars, #product, #story, #roadmap, #pricing, #contact{
+  #top, #watch, #problem, #how-it-works, #pillars, #product, #story, #platform, #pricing, #contact{
     scroll-margin-top:76px;
   }
   .hs-modal{max-height:92vh; padding:28px 20px 24px;}
@@ -400,7 +387,7 @@ footer .fnav a, .fnav-chat{
     </a>
     <div class="navlinks" id="site-nav">
       <a href="#how-it-works">How it works</a>
-      <a href="#roadmap">Where we&rsquo;re headed</a>
+      <a href="#platform">Platform</a>
       <a href="/blog/">Blog</a>
       <a class="nav-login" href="https://admin.buildwithbuoy.com/admin/login">Log in</a>
     </div>
@@ -417,8 +404,8 @@ footer .fnav a, .fnav-chat{
     <div class="hero-copy">
       <p class="eyebrow">PROCESS TRUTH FOR YOUR CRM</p>
       <h1>Do you trust your CRM data to make GTM decisions?</h1>
-      <p class="lede">Every team walks into the leadership meeting with a different number. Buoy documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift today&mdash;so you argue less about who is right and decide faster on process, people, and strategy.</p>
-      <p class="position">Today, Buoy is the <strong>judged context layer for your CRM</strong>. The North Star is your <strong>CRM &amp; data architect</strong>.</p>
+      <p class="lede">Every team walks into the leadership meeting with a different number. Buoy documents how your GTM process is supposed to work, checks your CRM against those rules, and flags drift&mdash;so you argue less about who is right and decide faster on process, people, and strategy.</p>
+      <p class="position">Buoy is the <strong>judged context layer for your CRM</strong> and your <strong>CRM &amp; data architect</strong>.</p>
       <div class="ctas">
         <a class="btn btn-primary" href="#contact">Start your free audit</a>
         <a class="quiet-link" href="#watch">See how it works <span class="chev" aria-hidden="true">&rarr;</span></a>
@@ -468,7 +455,7 @@ footer .fnav a, .fnav-chat{
     <div class="watch-card">
       <div class="watch-bar">
         <p class="watch-kicker">Inside Buoy · 1:44</p>
-        <p class="watch-sub">See how Buoy maps your CRM, turns findings into live rules automatically, traces dependency impact, and monitors drift.</p>
+        <p class="watch-sub">See how Buoy maps your CRM, turns findings into live rules automatically, traces dependency impact, watches drift, and keeps AI tools on a governed view of your CRM.</p>
       </div>
       <div class="watch-frame">
         <video controls preload="metadata" playsinline poster="assets/inside-buoy-poster.png">
@@ -505,8 +492,8 @@ footer .fnav a, .fnav-chat{
 <section class="section" id="pillars">
   <div class="wrap">
     <div class="section-head">
-      <h2>What Buoy delivers today</h2>
-      <p>Audit, Validation, Dependency Impact, Safe Change Guard, Sonar, and Read-Only MCP are live. Governed CRM writes stay in vision.</p>
+      <h2>What Buoy delivers</h2>
+      <p>Audit, Validation, Dependency Impact, Safe Change Guard, Sonar, MCP &amp; Agent Context, and Governed Data &amp; CRM Changes run as one judged layer for your CRM.</p>
     </div>
     <div class="pillar-grid">
       <article class="card">
@@ -518,8 +505,8 @@ footer .fnav a, .fnav-chat{
         <p>Filled fields are not the same as true ones. Validation checks CRM records and setup against your rules every day and surfaces gaps right where reps and RevOps work, with the exact rule and reason behind every flag.</p>
       </article>
       <article class="card">
-        <h3>A judged context layer built for what comes next.</h3>
-        <p>AI agents and automation are only as safe as the rules underneath them. Because Buoy tracks your process definitions, field-truth history, and setup changes over time, it gives both your team and your AI tools a trusted map of what is right&mdash;and lays the groundwork for safe, governed CRM changes ahead.</p>
+        <h3>A judged context layer for your team and your AI tools.</h3>
+        <p>AI agents and automation are only as safe as the rules underneath them. Buoy tracks your process definitions, field-truth history, and setup changes over time, so both your team and your AI tools work from a judged map of what is right&mdash;and governed CRM changes land with previews, human approval, and full undo.</p>
       </article>
     </div>
   </div>
@@ -529,18 +516,16 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>How Buoy works</h2>
-      <p>Start with the Audit. Buoy turns what it finds into live rules automatically, then Validation keeps those rules holding in the portal and browser extension.</p>
+      <p>Start with the Audit. Buoy turns what it finds into live rules automatically, then Validation keeps those rules holding in the portal and browser extension. The rest of the platform maps impact, guards setup changes, watches drift, serves AI tools, and builds governed CRM changes.</p>
     </div>
     <div class="step-grid">
       <article class="card">
-        <p class="step-label"><span class="kicker-live">Live</span></p>
         <h3>Audit</h3>
-        <p class="term">One-time setup and cleanup. Documents how your GTM process is supposed to work, dispositions fields and rules, and finds where your CRM drifted.</p>
+        <p class="term">One-time setup and cleanup. Documents how your GTM process is supposed to work, maps your Revenue Bowtie, dispositions fields and rules, and finds where your CRM drifted.</p>
       </article>
       <article class="card">
-        <p class="step-label"><span class="kicker-live">Live</span></p>
         <h3>Validation</h3>
-        <p>Live subscription. Keeps definitions holding in the portal and browser extension. Buoy turns what it finds into live rules automatically. Flags drift in the record today, not in next quarter&rsquo;s leadership deck. Subscribe to keep it right. Same login, more features.</p>
+        <p>Subscription. Keeps definitions holding in the portal and browser extension. Buoy turns what it finds into live rules automatically. Flags drift in the record, not in next quarter&rsquo;s leadership deck. Subscribe to keep it right. Same login, more features.</p>
       </article>
     </div>
   </div>
@@ -550,7 +535,7 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>The same Ledger your team works in</h2>
-      <p>Gaps, customer journey stages, and rules sit together, with the finding, the rule, and the reason on the same page. Dependency Impact, Safe Change Guard, Sonar, and Read-Only MCP are live alongside Audit and Validation.</p>
+      <p>Gaps, customer journey stages, and rules sit together, with the finding, the rule, and the reason on the same page. Dependency Impact, Safe Change Guard, Sonar, MCP &amp; Agent Context, and Governed Data &amp; CRM Changes run alongside Audit and Validation.</p>
     </div>
     <div class="product-split">
       <div class="ledger">
@@ -630,7 +615,7 @@ footer .fnav a, .fnav-chat{
   <div class="wrap">
     <div class="section-head">
       <h2>Context without judgment just scales the mess.</h2>
-      <p>Every CRM vendor now promises a &ldquo;context layer&rdquo; and AI agents that update records on their own. Reading what is in your CRM is easy. Knowing whether what is in your CRM actually matches your process&mdash;and what will break if you change it&mdash;is the hard part.</p>
+      <p>Every CRM vendor now promises a &ldquo;context layer&rdquo; and AI agents that update records without a judged view of your rules. Reading what is in your CRM is easy. Knowing whether what is in your CRM actually matches your process&mdash;and what will break if you change it&mdash;is the hard part.</p>
     </div>
     <div class="contrast-grid">
       <article class="card contrast-col">
@@ -649,70 +634,54 @@ footer .fnav a, .fnav-chat{
   </div>
 </section>
 
-<section class="section" id="roadmap">
+<section class="section" id="platform">
   <div class="wrap">
     <div class="section-head">
-      <h2>Where we&rsquo;re headed</h2>
-      <p>Audit, Validation, Dependency Impact, Safe Change Guard, Sonar, and Read-Only MCP are live today. Governed Data &amp; CRM Changes stay in Vision. Buoy does not write into your CRM on its own.</p>
+      <h2>The Buoy platform</h2>
+      <p>One judged context layer for your CRM. Buoy documents how your GTM process is supposed to work, keeps those rules holding, shows what a change will affect, and builds governed CRM changes with previews, human approval, and full undo.</p>
     </div>
-    <div class="road-live">
-      <p class="road-label">Live</p>
-      <div class="road-grid">
-        <article class="card road-card">
-          <p class="when"><span class="kicker-live">Live</span></p>
-          <h3>Audit</h3>
-          <p>Free deep CRM audit. Documents how your GTM process is supposed to work and finds where your CRM drifted.</p>
-        </article>
-        <article class="card road-card">
-          <p class="when"><span class="kicker-live">Live</span></p>
-          <h3>Validation</h3>
-          <p>Keeps definitions holding in the portal and browser extension. Buoy turns what it finds into live rules automatically. Subscribe to keep it right. Same login, more features.</p>
-        </article>
-        <article class="card road-card">
-          <p class="when"><span class="kicker-live">Live</span></p>
-          <h3>Dependency Impact</h3>
-          <p>Maps what uses each property, stage, and workflow, then shows what a setup change will affect.</p>
-        </article>
-        <article class="card road-card">
-          <p class="when"><span class="kicker-live">Live</span></p>
-          <h3>Safe Change Guard</h3>
-          <p>Checks a proposed setup change against live rules and dependency impact before it lands.</p>
-        </article>
-        <article class="card road-card">
-          <p class="when"><span class="kicker-live">Live</span></p>
-          <h3>Sonar</h3>
-          <p>Watches your CRM for drift over time and flags when definitions slip.</p>
-        </article>
-        <article class="card road-card">
-          <p class="when"><span class="kicker-live">Live</span></p>
-          <h3>Read-Only MCP</h3>
-          <p>Gives your AI tools a read-only view of your CRM rules, findings, and drift.</p>
-        </article>
-      </div>
+    <div class="platform-grid">
+      <article class="card platform-card">
+        <h3>Audit</h3>
+        <p>Free deep CRM audit. Documents how your GTM process is supposed to work, maps your Revenue Bowtie, and finds where your CRM drifted.</p>
+      </article>
+      <article class="card platform-card">
+        <h3>Validation</h3>
+        <p>Keeps definitions holding in the portal and browser extension. Buoy turns what it finds into live rules automatically. Subscribe to keep it right. Same login, more features.</p>
+      </article>
+      <article class="card platform-card">
+        <h3>Dependency Impact</h3>
+        <p>Maps what uses each property, stage, and workflow, then shows what a setup change will affect before you touch it.</p>
+      </article>
+      <article class="card platform-card">
+        <h3>Safe Change Guard</h3>
+        <p>Checks a proposed setup change against live rules and dependency impact before it lands.</p>
+      </article>
+      <article class="card platform-card">
+        <h3>Sonar</h3>
+        <p>Watches your CRM continuously for drift over time and flags when definitions slip.</p>
+      </article>
+      <article class="card platform-card">
+        <h3>MCP &amp; Agent Context</h3>
+        <p>Gives your AI tools and agents a governed, judged view of your CRM rules, definitions, and drift through MCP.</p>
+      </article>
+      <article class="card platform-card">
+        <h3>Governed Data &amp; CRM Changes</h3>
+        <p>Fixes drifting data and builds governed CRM changes with previews, human approval, and full undo&mdash;so automation stays fast without breaking what works.</p>
+      </article>
     </div>
-    <div class="road-vision">
-      <p class="road-label">Vision</p>
-      <div class="road-grid">
-        <article class="card road-card">
-          <p class="when"><span class="kicker-vision">Vision</span></p>
-          <h3>Governed Data &amp; CRM Changes</h3>
-          <p>Autonomous data fixing and CRM building, with previews, human approval, and undo. Writes stay locked until that judged layer is in place.</p>
-        </article>
-      </div>
-    </div>
-    <p class="north-star"><strong>North Star:</strong> your CRM &amp; data architect&mdash;an all-in-one system that documents your rules, catches drift, shows what a change will break, and, in vision, earns the right to fix data and evolve your CRM safely.</p>
+    <p class="north-star">Buoy is your CRM &amp; data architect: it documents your rules, catches drift, shows what a change will affect, and fixes data and evolves your CRM with previews, human approval, and full undo.</p>
   </div>
 </section>
 
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="section-head">
-      <h2>Start today</h2>
+      <h2>Start with a free audit</h2>
       <p>Begin with a free deep CRM audit. Subscribe when you want Buoy to keep the rules holding.</p>
     </div>
     <div class="start-grid">
       <article class="card start-card">
-        <p class="step-label"><span class="kicker-live">Live</span></p>
         <h3>Free Deep CRM Audit</h3>
         <p class="price-amount">$0</p>
         <p class="term">1 full deep CRM audit per company portal</p>
@@ -724,7 +693,6 @@ footer .fnav a, .fnav-chat{
         <p class="start-cta"><a class="btn btn-primary" href="#contact">Start your free audit</a></p>
       </article>
       <article class="card start-card">
-        <p class="step-label"><span class="kicker-live">Live</span></p>
         <h3>All of Buoy</h3>
         <p class="price-amount">$499<span>/month</span></p>
         <p class="price-cycle">or $4,990/year <span class="pill pill-ok">2 months free</span></p>
@@ -734,7 +702,8 @@ footer .fnav a, .fnav-chat{
           <li>Dependency Impact for setup changes</li>
           <li>Safe Change Guard before a change lands</li>
           <li>Sonar drift monitoring</li>
-          <li>Read-Only MCP for your AI tools</li>
+          <li>MCP &amp; Agent Context for your AI tools and agents</li>
+          <li>Governed Data &amp; CRM Changes with previews, human approval, and full undo</li>
         </ul>
         <p class="price-note">Subscribe to keep it right. Same login, more features.</p>
         <p class="start-cta"><a class="btn btn-primary" href="#contact">Start your free audit</a></p>
@@ -762,11 +731,11 @@ footer .fnav a, .fnav-chat{
         <img src="/assets/buoy-mark.svg" alt="Buoy">
         <span class="word">buoy<span class="dot" aria-hidden="true"></span></span>
       </a>
-      <p class="fnote">Buoy documents how your process is supposed to run, then flags the moment your CRM drifts from it.</p>
+      <p class="fnote">Buoy documents how your process is supposed to run, flags the moment your CRM drifts from it, and builds governed CRM changes with previews, human approval, and full undo.</p>
     </div>
     <div class="fnav">
       <a href="#how-it-works">How it works</a>
-      <a href="#roadmap">Where we&rsquo;re headed</a>
+      <a href="#platform">Platform</a>
       <a href="/blog/">Blog</a>
       <a href="https://admin.buildwithbuoy.com/admin/login">Log in</a>
       <button class="fnav-chat" type="button" onclick="openAuditModal(event)">Let's chat</button>
